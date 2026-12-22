@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Shopping list</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:Figtree;src:url(figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#171717,#f3f3f1);--soft:light-dark(#595959,#b5b5b0);--line:light-dark(#d9d9d6,#3b3b39)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:var(--bg);color:var(--ink);font:500 16px/1.35 Figtree,Roboto,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid light-dark(#0b57d0,#a8c7fa);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header{padding:8px 12px;display:flex;gap:8px;align-items:center;min-height:62px}
+header input{flex:1;height:46px;border:0;border-radius:12px;background:light-dark(#efefec,#2a2a28);padding:0 14px;font-size:17px}
+header input::placeholder{color:var(--soft);opacity:1}
+.plain,.solid{height:46px;padding:0 16px;border-radius:12px;font-weight:700;white-space:nowrap}
+.plain{background:none;border:1.5px solid var(--line)}
+.solid,.plain[aria-pressed=true]{background:var(--ink);color:var(--bg);border:0}
+.left{flex:1;font-size:22px;font-weight:700;line-height:1.1}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:7px;overflow:hidden}.bar i{display:block;height:100%;background:light-dark(#1b7a35,#7ed492)}
+main{overflow-y:auto;overscroll-behavior:contain}
+#list{columns:330px;column-gap:0}
+section{break-inside:avoid;padding:5px 10px 9px;background:light-dark(oklch(.93 .055 var(--h)),oklch(.27 .04 var(--h)))}
+h2{margin:0;font-size:15px;font-weight:700;line-height:23px;color:light-dark(oklch(.38 .1 var(--h)),oklch(.87 .08 var(--h)))}
+h2 button{all:unset;cursor:pointer;line-height:40px;text-decoration:underline;text-underline-offset:3px}
+h2 button:focus-visible{outline:3px solid}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips button{min-height:38px;padding:4px 9px;border:0;border-radius:10px;text-align:left;font-weight:600;font-size:15.5px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;background:light-dark(#fff,oklch(.37 .045 var(--h)))}
+.chips button[aria-pressed=true]{background:light-dark(oklch(.42 .12 var(--h)),oklch(.84 .12 var(--h)));color:light-dark(#fff,#141414)}
+.edit .chips button{outline:1.5px dashed light-dark(oklch(.55 .1 var(--h)),oklch(.7 .08 var(--h)));outline-offset:-1.5px}
+.edit .chips button:focus-visible{outline:3px solid}
+#tip{min-height:52px}
+.edit .chips button.from{opacity:.35}
+.edit .chips button.before{box-shadow:-5px 0 0 var(--ink)}.edit .chips button.after{box-shadow:5px 0 0 var(--ink)}
+.edit .chips.into{box-shadow:inset 5px 0 0 var(--ink);min-height:38px}
+.edit .chips:empty{min-height:38px}
+#ghost{position:fixed;left:0;top:0;z-index:5;pointer-events:none;padding:9px 12px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;white-space:nowrap}
+.shop .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.shop .chips button{min-height:54px;font-size:17px;line-height:1.2;display:flex;align-items:center;gap:10px;padding:6px 10px}
+.shop .chips button::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;border:2px solid light-dark(oklch(.5 .12 var(--h)),oklch(.8 .1 var(--h)))}
+.shop .chips button[aria-pressed=true]{background:none;color:var(--soft);text-decoration:line-through}
+.shop .chips button[aria-pressed=true]::before{border:0;background:light-dark(oklch(.5 .12 var(--h)),oklch(.8 .1 var(--h))) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
+.note{display:flex;align-items:center;gap:10px;padding:4px 12px;font-size:14px;color:var(--soft)}.note span{flex:1}
+.link{background:none;border:0;min-height:44px;padding:0 4px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.end{padding:12px;display:flex;flex-wrap:wrap;gap:8px}
+.empty{padding:18vh 28px;text-align:center;font-size:18px}.empty b{display:block;font-size:24px;margin-bottom:6px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px;border-top:1px solid var(--line)}
+nav button{height:48px;border:0;border-radius:12px;background:none;font-weight:700;font-size:17px;color:var(--soft)}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#toast{position:fixed;left:12px;right:12px;bottom:74px;max-width:460px;margin:auto;display:flex;align-items:center;padding:4px 8px 4px 16px;border-radius:12px;background:var(--ink);color:var(--bg)}#toast span{flex:1}
+dialog{border:0;border-radius:18px 18px 0 0;padding:20px 16px;width:100%;max-width:480px;margin:auto auto 0;background:var(--bg);color:var(--ink)}
+@media(min-width:600px){dialog{margin:auto;border-radius:18px}}
+dialog::backdrop{background:#0009}
+form{display:grid;gap:12px}form h3:focus{outline:0}form h3{margin:0;font-size:22px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--soft)}
+label input,label select{height:48px;width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:0 12px;font-size:17px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .solid{flex:1}
+.menu{display:grid;gap:8px}.menu button{min-height:54px;text-align:left;padding:8px 14px;white-space:normal}.menu small{display:block;font-size:14px;font-weight:500;color:var(--soft)}
+.icon{width:46px;padding:0;font-size:22px;line-height:1}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.tabs button{white-space:normal;padding:4px 8px;line-height:1.15}
+dialog:has(canvas){max-width:660px}canvas{display:block;margin:auto;max-width:100%;image-rendering:pixelated;border-radius:8px}
+video{width:100%;max-height:56vh;object-fit:cover;border-radius:12px;background:#000}
+form p{margin:0}
+.danger{color:light-dark(#b3261e,#ffb4ab)}
+.hues{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:0;margin:0}.hues legend{font-size:14px;font-weight:600;color:var(--soft);padding:0 0 4px}
+.hues input{appearance:none;width:44px;height:44px;margin:0;border-radius:12px;background:light-dark(oklch(.8 .11 var(--h)),oklch(.5 .1 var(--h)))}.hues input:checked{box-shadow:inset 0 0 0 4px var(--ink)}
+</style></head><body>
+<h1 class="sr">Shopping list</h1>
+<header id="head"></header>
+<main><div id="tip" class="note" hidden><span>Tap an item to change it. Hold and drag to move it.</span></div><div id="list"></div><div id="end" class="end"></div></main>
+<nav><button id="tabAll">All items</button><button id="tabShop">To buy</button></nav>
+<div id="toast" role="status" hidden><span></span><button class="link" id="undo">Undo</button></div>
+<dialog id="dlg"><form method="dialog" id="form"></form></dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script src="qrcode.js"></script>
+<script>
+{
+const KEY='ger-shopping-list', $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const uid=()=>'i'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const HUES=[140,18,98,45,268,225,80,190,315];
+
+// state: sections, items in display order, and what this trip needs: need[id] = {got}
+const seed=()=>({v:2,cats:[['Fruit & veg',140],['Meat',18],['Cheese & dairy',98],['Pizza & gnocchi',45],['Cans & eggs',268],['Frozen',225],['Rice, pasta & pantry',80],['Bread & cookies',52],['Drinks',190],['House supplies',315]].map(([name,hue],n)=>({id:'s'+n,name,hue})),items:[],need:{},recipes:[]});
+let S,prev=null,view='all',edit=false,q='',timer;
+const read=()=>{const raw=localStorage.getItem(KEY);if(!raw)return null;try{const x=JSON.parse(raw);if(x.items&&x.cats&&x.need)return x}catch{}
+  localStorage.setItem(KEY+'-damaged',raw);return null};
+try{S=read()}catch{}
+S??=seed();
+const say=(msg,undo)=>{$('toast').firstChild.textContent=msg;$('undo').hidden=!undo;$('toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,6000)};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch{return false}};
+
+function change(fn,msg){
+  const before=JSON.stringify(S);fn();const saved=save();draw();
+  if(!saved)say('This browser could not save the change');
+  else if(msg){prev=before;say(msg,true)}
+  else $('toast').hidden=true;
+}
+
+function head(){
+  if(view==='shop'){
+    const n=Object.values(S.need),got=n.filter(x=>x.got).length;
+    $('head').innerHTML=n.length?`<div class="left">${got===n.length?'All done':n.length-got+' left'}<div class="bar"><i style="width:${got/n.length*100}%"></i></div></div><button class="solid" id="finish" ${got?'':'hidden'}>Finish</button>`:'<div class="left">To buy</div>';
+  }else if(!$('find')){
+    $('head').innerHTML=`<label class="sr" for="find">Find or add an item</label><input id="find" type="search" enterkeyhint="done" autocomplete="off" placeholder="Find or add an item"><button class="plain" id="edit"></button><button class="plain icon" id="menu" aria-label="Menu">⋮</button>`;
+    $('find').value=q;
+  }
+  if($('edit')){$('edit').textContent=edit?'Done':'Edit';$('edit').setAttribute('aria-pressed',edit)}
+}
+
+function draw(){
+  const focus=document.activeElement?.id,shop=view==='shop',f=fold(q.trim());
+  head();
+  const n=Object.keys(S.need).length;
+  $('tabShop').textContent='To buy'+(n?' ('+n+')':'');
+  $('tabAll').setAttribute('aria-pressed',!shop);$('tabShop').setAttribute('aria-pressed',shop);
+  $('tip').hidden=!edit;
+  $('list').className=shop?'shop':edit?'edit':'';
+  let html=S.cats.map(c=>{
+    const its=S.items.filter(i=>i.cat===c.id&&(shop?S.need[i.id]:!f||fold(i.name).includes(f)));
+    if(!its.length&&!(edit&&!f))return'';
+    return `<section style="--h:${+c.hue}"><h2>${edit?`<button id="c-${esc(c.id)}" data-cat="${esc(c.id)}">${esc(c.name)}</button>`:esc(c.name)}</h2><div class="chips">${its.map(i=>{
+      const w=S.need[i.id],on=shop?w.got:!!w;
+      return `<button id="b-${esc(i.id)}" data-item="${esc(i.id)}" ${edit?'':`aria-pressed="${on}"`}><span>${esc(i.name)}</span></button>`}).join('')}</div></section>`}).join('');
+  if(!html)html=shop?'<div class="empty"><b>Nothing to buy yet</b>Tap items in All items and they appear here.</div>':S.items.length||edit?'':'<div class="empty"><b>Your list is empty</b>Load your items file, or type an item at the top to add it.</div>';
+  $('list').innerHTML=html;
+  const exact=S.items.some(i=>fold(i.name).replace(/[^\p{L}\p{N} /&]/gu,'').trim()===f);
+  $('end').innerHTML=shop?(n?'<button class="plain" id="clear">Clear the whole list</button>':''):
+    f?(exact?'':`<button class="solid" id="addq">Add “${esc(q.trim())}”</button>`):
+    !S.items.length&&!edit?'<button class="solid" id="load">Load items or backup</button><button class="plain" id="scan">Scan QR from PC</button>':
+    edit?'<button class="solid" id="newitem">New item</button><button class="plain" id="newcat">New section</button>':'';
+  if(focus&&document.activeElement?.id!==focus)$(focus)?.focus({preventScroll:true});
+}
+
+const opts=(list,sel)=>list.map(([v,t])=>`<option value="${esc(v)}" ${v===sel?'selected':''}>${esc(t)}</option>`).join('');
+// "place" is the id of the neighbour this one comes after ('' = first)
+const places=(list,id)=>{const o=list.filter(x=>x.id!==id),at=list.findIndex(x=>x.id===id);
+  return opts([['','First'],...o.map(x=>[x.id,'After '+x.name])],at<0?o.at(-1)?.id??'':at?list[at-1].id:'')};
+const insertAfter=(arr,x,after,firstOf)=>{const k=after?arr.findIndex(y=>y.id===after)+1:firstOf?Math.max(0,arr.findIndex(firstOf)):0;arr.splice(k,0,x)};
+const buttons=del=>`<div class="row">${del?'<button type="button" class="plain danger" id="del">Delete</button>':''}<button type="button" class="plain" id="cancel">Cancel</button><button class="solid">Save</button></div>`;
+
+function itemSheet(id,name=''){
+  const it=S.items.find(i=>i.id===id),cat=it?.cat??S.cats[0]?.id;
+  if(!cat)return catSheet();
+  $('form').innerHTML=`<h3 tabindex="-1">${it?'Edit item':'New item'}</h3><label>Name<input id="fname" required maxlength="60" autocomplete="off" value="${esc(it?.name??name)}"></label>
+<label>Section<select id="fcat">${opts(S.cats.map(c=>[c.id,c.name]),cat)}</select></label><label>Position<select id="fpos"></select></label>${buttons(it)}`;
+  const pos=()=>$('fpos').innerHTML=places(S.items.filter(i=>i.cat===$('fcat').value),id);
+  pos();$('fcat').onchange=pos;
+  $('form').onsubmit=()=>{
+    const n=$('fname').value.trim(),c=$('fcat').value,p=$('fpos').value;if(!n)return;
+    q='';if($('find'))$('find').value='';
+    change(()=>{const x=it?S.items.splice(S.items.findIndex(i=>i.id===id),1)[0]:{id:uid()};x.name=n;x.cat=c;
+      insertAfter(S.items,x,p,i=>i.cat===c);
+      if(!it)S.need[x.id]={got:false}},it?'':'Added '+n);
+  };
+  if(it)$('del').onclick=()=>{$('dlg').close();change(()=>{S.items=S.items.filter(i=>i.id!==id);delete S.need[id]},'Deleted '+it.name)};
+  open();
+}
+function catSheet(id){
+  const c=S.cats.find(c=>c.id===id),used=S.items.some(i=>i.cat===id),hue=c?.hue??HUES[S.cats.length%HUES.length],hs=HUES.includes(hue)?HUES:[hue,...HUES];
+  $('form').innerHTML=`<h3 tabindex="-1">${c?'Edit section':'New section'}</h3><label>Name<input id="fname" required maxlength="40" autocomplete="off" value="${esc(c?.name??'')}"></label>
+<label>Position in the shop<select id="fpos">${places(S.cats,id)}</select></label>
+<fieldset class="hues"><legend>Colour</legend>${hs.map((h,n)=>`<input type="radio" name="hue" aria-label="Colour ${n+1}" value="${+h}" style="--h:${+h}" ${h===hue?'checked':''}>`).join('')}</fieldset>${c&&used?'<div>To delete this section, first move or delete its items.</div>':''}${buttons(c&&!used)}`;
+  $('form').onsubmit=()=>{const n=$('fname').value.trim(),p=$('fpos').value,h=+$('form').elements.hue.value;if(!n)return;
+    change(()=>{const x=c?S.cats.splice(S.cats.findIndex(y=>y.id===id),1)[0]:{id:uid()};x.name=n;x.hue=h;insertAfter(S.cats,x,p)})};
+  if($('del'))$('del').onclick=()=>{$('dlg').close();change(()=>S.cats=S.cats.filter(y=>y.id!==id),'Deleted '+c.name)};
+  open();
+}
+function open(){$('cancel').onclick=()=>$('dlg').close();$('dlg').showModal();if($('fname').value)$('form').querySelector('h3').focus()}
+
+const go=v=>{view=v;edit=false;q='';$('head').innerHTML='';draw();document.querySelector('main').scrollTop=0};
+const clear=msg=>change(()=>{S.need={}},msg);
+const acts={
+  tabAll:()=>go('all'),tabShop:()=>go('shop'),edit:()=>{edit=!edit;draw()},
+  menu:()=>menu(),load:()=>$('file').click(),scan:()=>scan(),clear:()=>clear('List cleared'),
+  addq:()=>itemSheet(null,q.trim()),newitem:()=>itemSheet(),newcat:()=>catSheet(),
+  finish:()=>{const left=Object.values(S.need).filter(x=>!x.got).length;
+    change(()=>{for(const k in S.need)if(S.need[k].got)delete S.need[k]},left?left+' not found, kept for next time':'Shopping finished')},
+  undo:()=>{if(prev){S=JSON.parse(prev);prev=null;$('toast').hidden=true;save();draw()}}
+};
+
+// ---- Menu, backup and QR ----
+const plain=s=>fold(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim(), count=(n,w)=>n+' '+w+(n===1?'':'s');
+function panel(title,html){
+  stopCam();$('form').innerHTML=`<h3 tabindex="-1">${esc(title)}</h3>${html}`;$('form').onsubmit=null;
+  if(!$('dlg').open)$('dlg').showModal();$('form').querySelector('h3').focus();
+}
+const CLOSE='<div class="row"><button class="solid">Close</button></div>';
+let install=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();install=e});
+function menu(){
+  let last=null;try{last=localStorage.getItem(KEY+'-backup')}catch{}
+  panel('Menu',`<div class="menu">${install?'<button type="button" class="plain" id="minst">Install on this device<small>Adds an icon and works without signal</small></button>':''}
+<button type="button" class="plain" id="mqr">Show QR for my phone<small>Send this list to another device</small></button>
+<button type="button" class="plain" id="mscan">Scan QR from PC</button>
+<button type="button" class="plain" id="msave">Save backup file<small>${last?'Last saved '+esc(new Date(+last).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})):'Never saved on this device'}</small></button>
+<button type="button" class="plain" id="mload">Load items or backup file</button></div>${CLOSE}`);
+  if(install)$('minst').onclick=()=>{$('dlg').close();install.prompt();install=null};
+  $('mqr').onclick=()=>showQR(Object.keys(S.need).length?'l':'s');$('mscan').onclick=scan;
+  $('msave').onclick=backup;$('mload').onclick=()=>{$('dlg').close();$('file').click()};
+}
+function backup(){
+  const d=new Date(),p=n=>String(n).padStart(2,'0'),a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'shopping-list',...S},null,1)],{type:'application/json'}));
+  a.download=`shopping-list-${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);
+  try{localStorage.setItem(KEY+'-backup',Date.now())}catch{}
+  $('dlg').close();say('Backup sent to your Downloads folder');
+}
+// Anything from a file or a QR is rebuilt field by field, with fresh ids.
+function build(cats,items,need){
+  const s={v:2,cats:[],items:[],need:{},recipes:[]},cm=new Map(),t=(x,n)=>String(x??'').replace(/\s+/g,' ').trim().slice(0,n);
+  for(const c of cats){const name=t(c.name,40);if(!name)continue;const id=uid();cm.set(c.id,id);s.cats.push({id,name,hue:Math.max(0,Math.min(360,+c.hue||0))})}
+  for(const i of items){const name=t(i.name,60),cat=cm.get(i.cat);if(!name||!cat)continue;const id=uid();s.items.push({id,name,cat});if(need.has(i.id))s.need[id]={got:need.get(i.id)}}
+  if(!s.items.length)throw Error('no items');
+  return s;
+}
+function fromFile(text){
+  const d=JSON.parse(text);
+  if(Array.isArray(d.items))return build(d.cats,d.items,new Map(Object.entries(d.need??{}).map(([k,v])=>[k,!!v?.got])));
+  return build(d.cats,d.cats.flatMap((c,n)=>c.items.map((name,k)=>({id:n+'-'+k,name,cat:c.id}))),new Map());
+}
+$('file').onchange=async e=>{
+  const f=e.target.files[0];e.target.value='';if(!f)return;
+  let s;try{s=fromFile(await f.text())}catch{return panel('This file can’t be read',`<p>Choose the items file or a backup saved from this app.</p>${CLOSE}`)}
+  replace(s,'this file');
+};
+function replace(s,from){
+  const put=()=>{if($('dlg').open)$('dlg').close();q='';edit=false;view='all';$('head').innerHTML='';change(()=>S=s,'Loaded '+count(s.items.length,'item'))};
+  if(!S.items.length)return put();
+  panel('Replace everything?',`<p>Your ${count(S.items.length,'item')} and sections here will be replaced by the ${count(s.items.length,'item')} from ${from}.</p><div class="row"><button class="plain">Cancel</button><button type="button" class="solid" id="yes">Replace</button></div>`);
+  $('yes').onclick=put;
+}
+// A QR holds this page's address plus the list after "#", which browsers never send to the server.
+const pack=async t=>{const b=new Uint8Array(await new Response(new Blob([t]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer());return btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const unpack=async t=>new Response(new Blob([Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+const lines=all=>S.cats.map(c=>{const n=S.items.filter(i=>i.cat===c.id&&(all||S.need[i.id])).map(i=>i.name);return n.length||all?['\t'+c.hue+'\t'+c.name,...n].join('\n'):''}).filter(Boolean).join('\n');
+async function showQR(kind){
+  const n=Object.keys(S.need).length;
+  panel('QR for my phone',`<div class="tabs"><button type="button" class="plain" id="ql" aria-pressed="${kind==='l'}" ${n?'':'disabled'}>To buy (${n})</button><button type="button" class="plain" id="qs" aria-pressed="${kind==='s'}">All items and sections</button></div>
+<p>${kind==='l'?'Adds these items to the list on your phone.':'Copies your whole setup to your phone. Use it the first time, or after changing items here.'} On the phone, open the menu and choose Scan QR from PC.</p><canvas id="qc" role="img" aria-label="QR code"></canvas><p id="qerr" class="danger" hidden>This list is too long for a QR. Save a backup file and load it on the phone instead.</p>${CLOSE}`);
+  $('ql').onclick=()=>showQR('l');$('qs').onclick=()=>showQR('s');
+  try{
+    const url=location.href.split(/[?#]/)[0]+'#'+kind+'='+await pack(lines(kind==='s')),code=qrcode(0,'L');code.addData(url,'Byte');code.make();
+    const c=$('qc');if(!c)return;
+    const m=code.getModuleCount(),k=Math.max(2,Math.floor(Math.min(620,innerWidth-32)*devicePixelRatio/(m+8))),x=c.getContext('2d');
+    c.width=c.height=(m+8)*k;c.style.width=c.width/devicePixelRatio+'px';
+    x.fillStyle='#fff';x.fillRect(0,0,c.width,c.width);x.fillStyle='#000';
+    for(let a=0;a<m;a++)for(let b=0;b<m;b++)if(code.isDark(a,b))x.fillRect((b+4)*k,(a+4)*k,k,k);
+  }catch{if($('qc')){$('qc').hidden=true;$('qerr').hidden=false}}
+}
+async function receive(hash){
+  const m=/#([ls])=([\w-]+)$/.exec(hash);if(!m)return false;
+  let cats=[],items=[];
+  try{for(const l of (await unpack(m[2])).split('\n')){if(l[0]==='\t'){const [,hue,name]=l.split('\t');cats.push({id:cats.length,hue,name})}else if(l)items.push({id:items.length,name:l,cat:cats.length-1})}
+    const s=build(cats,items,new Map());
+    if(m[1]==='s'){const had=new Map(S.items.filter(i=>S.need[i.id]).map(i=>[plain(i.name),S.need[i.id].got]));for(const i of s.items)if(had.has(plain(i.name)))s.need[i.id]={got:had.get(plain(i.name))};replace(s,'the QR')}
+    else{
+      panel('Add '+count(s.items.length,'item')+' to your list?',`<p>${s.items.map(i=>esc(i.name)).join(', ')}</p><div class="row"><button class="plain">Cancel</button><button type="button" class="solid" id="yes">Add</button></div>`);
+      $('yes').onclick=()=>{$('dlg').close();change(()=>{for(const i of s.items){
+        let x=S.items.find(y=>plain(y.name)===plain(i.name));
+        if(!x){const from=s.cats.find(c=>c.id===i.cat);let c=S.cats.find(c=>plain(c.name)===plain(from.name));if(!c)S.cats.push(c=from);S.items.push(x={id:i.id,name:i.name,cat:c.id})}
+        S.need[x.id]={got:false}}},'Added '+count(s.items.length,'item'))};
+    }
+  }catch{panel('This QR can’t be read',`<p>Show the QR again on the PC and scan it once more.</p>${CLOSE}`)}
+  return true;
+}
+let cam=null;
+function stopCam(){cam?.getTracks().forEach(t=>t.stop());cam=null}
+$('dlg').addEventListener('close',stopCam);
+async function scan(){
+  const other=`<p>Use your phone’s camera app or Google Lens instead: point it at the QR on the PC and open the link.</p>${CLOSE}`;
+  if(!('BarcodeDetector' in window)||!navigator.mediaDevices)return panel('This browser can’t scan inside the app',other);
+  panel('Scan QR from PC',`<p>On the PC, open the menu and choose Show QR for my phone.</p><video id="cam" muted playsinline></video>${CLOSE}`);
+  const video=$('cam');
+  try{
+    const det=new BarcodeDetector({formats:['qr_code']}),st=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1920},height:{ideal:1080}}});
+    if(!video.isConnected||!$('dlg').open){st.getTracks().forEach(t=>t.stop());return}
+    cam=st;video.srcObject=st;await video.play();
+    while(cam===st){
+      for(const c of await det.detect(video).catch(()=>[]))if(/#[ls]=/.test(c.rawValue)&&await receive(c.rawValue))return;
+      await new Promise(r=>setTimeout(r,150));
+    }
+  }catch{if(video.isConnected)panel('The camera did not open',`<p>Allow the camera for this app and try again.</p>${other}`)}
+}
+const incoming=()=>{const h=location.hash;if(/^#[ls]=/.test(h)){history.replaceState(null,'',location.pathname);receive(h)}};
+addEventListener('hashchange',incoming);
+// the app and a browser tab share the same saved list
+addEventListener('storage',e=>{if(e.key===KEY){try{S=read()??S}catch{}draw()}});
+
+let held=false;
+// Dragging in Edit: a mouse drags at once, a finger holds first so that swiping still scrolls.
+let drag=null;
+const unmark=()=>document.querySelectorAll('.before,.after,.into').forEach(e=>e.classList.remove('before','after','into'));
+function lift(){
+  clearTimeout(drag.timer);drag.on=true;held=true;$('toast').hidden=true;
+  drag.el.classList.add('from');
+  drag.ghost=document.createElement('div');drag.ghost.id='ghost';drag.ghost.textContent=drag.el.textContent;document.body.append(drag.ghost);
+  if(drag.touch)try{navigator.vibrate?.(15)}catch{}
+  const main=document.querySelector('main');
+  const step=()=>{if(!drag?.on)return;const r=main.getBoundingClientRect(),up=r.top+56-drag.y,down=drag.y-r.bottom+56,v=up>0?-up:down>0?down:0;
+    if(v){main.scrollTop+=Math.max(-14,Math.min(14,v/4));aim()}
+    drag.raf=requestAnimationFrame(step)};
+  aim();step();
+}
+function aim(){
+  const {x,y,el,ghost,touch}=drag;
+  ghost.style.transform=`translate(${Math.max(4,Math.min(innerWidth-ghost.offsetWidth-4,x-ghost.offsetWidth/2))}px,${y-(touch?64:20)}px)`;
+  unmark();drag.to=null;
+  const box=document.elementFromPoint(x,y)?.closest('section')?.querySelector('.chips');if(!box)return;
+  let best,min=Infinity;
+  for(const b of box.children){const r=b.getBoundingClientRect(),d=Math.max(r.left-x,x-r.right,0)+4*Math.max(r.top-y,y-r.bottom,0);if(d<min){min=d;best=[b,x>r.left+r.width/2]}}
+  if(!best){box.classList.add('into');drag.to={cat:box.parentNode.querySelector('[data-cat]').dataset.cat};return}
+  if(best[0]===el)return;
+  best[0].classList.add(best[1]?'after':'before');drag.to={id:best[0].dataset.item,after:best[1]};
+}
+function drop(ok){
+  if(!drag)return;const d=drag;drag=null;clearTimeout(d.timer);if(!d.on)return;
+  cancelAnimationFrame(d.raf);d.ghost.remove();unmark();d.el.classList.remove('from');
+  if(!ok||!d.to)return;
+  const id=d.el.dataset.item,name=S.items.find(i=>i.id===id).name;
+  change(()=>{const x=S.items.splice(S.items.findIndex(i=>i.id===id),1)[0],k=S.items.findIndex(i=>i.id===d.to.id);
+    x.cat=d.to.cat??S.items[k].cat;S.items.splice(k<0?S.items.length:k+(d.to.after?1:0),0,x)},'Moved '+name);
+}
+document.addEventListener('pointerdown',e=>{
+  const el=e.target.closest('[data-item]');if(!edit||!el||e.button||!e.isPrimary)return;
+  const touch=e.pointerType!=='mouse';
+  drag={el,touch,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY};
+  if(touch)drag.timer=setTimeout(lift,280);
+});
+document.addEventListener('pointermove',e=>{
+  if(!drag||!e.isPrimary)return;drag.x=e.clientX;drag.y=e.clientY;
+  if(drag.on)return aim();
+  if(Math.hypot(drag.x-drag.x0,drag.y-drag.y0)>(drag.touch?10:5)){if(drag.touch){clearTimeout(drag.timer);drag=null}else lift()}
+});
+document.addEventListener('pointerup',()=>drop(true));
+document.addEventListener('pointercancel',()=>drop(false));
+document.addEventListener('touchmove',e=>{if(drag?.on)e.preventDefault()},{passive:false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')drop(false)});
+addEventListener('pointerdown',()=>held=false,true);
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.closest('dialog'))return;
+  if(held){held=false;return}
+  const {item,cat}=b.dataset;
+  if(cat)return catSheet(cat);
+  if(!item)return acts[b.id]?.();
+  if(edit)return itemSheet(item);
+  change(()=>{if(view==='shop')S.need[item].got=!S.need[item].got;else if(S.need[item])delete S.need[item];else S.need[item]={got:false}});
+});
+// long press (or right click) opens an item without entering Edit
+document.addEventListener('contextmenu',e=>{const b=e.target.closest('[data-item]');if(b){e.preventDefault();if(edit&&e.pointerType==='touch'||drag?.on)return;held=e.pointerType==='touch';itemSheet(b.dataset.item)}});
+document.addEventListener('input',e=>{if(e.target.id==='find'){q=e.target.value;draw()}});
+document.addEventListener('keydown',e=>{if(e.target.id==='find'&&e.key==='Enter'){e.preventDefault();$('addq')?$('addq').click():e.target.blur()}});
+draw();incoming();
+navigator.storage?.persist?.().catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script></body></html>
