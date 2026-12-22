@@ -1,0 +1,3607 @@
+{
+ "version": 3,
+ "about": "item = exact shopping app name (null = never goes on the list); new = not in the app yet; qty has one text per value of portions; diet = meat, fish or vegetarian; vegetarian = complete alternative version when present. Filters: Vegetarian shows diet vegetarian plus recipes that have a vegetarian version; Fish-vegetarian also shows diet fish. In steps and nightBefore, {key} or {key|text shown} is a tappable ingredient; key matches ingredients[].key. Every ingredient appears in at least one step, except noStep ones. prep = cutting plan; whileStep null = before starting, n = while step n cooks.",
+ "recipes": [
+  {
+   "id": "lentil-stew-pork",
+   "name": "Lentil stew with pork",
+   "emoji": "🍲",
+   "minutes": 75,
+   "tags": [
+    "Batch cooking",
+    "Freezes"
+   ],
+   "status": "your own recipe",
+   "ingredients": [
+    {
+     "name": "Pardina lentils, dry",
+     "qty": {
+      "3": "200 g",
+      "6": "400 g"
+     },
+     "item": "Lentils 🫘",
+     "key": "lentils"
+    },
+    {
+     "name": "Pork tenderloin",
+     "qty": {
+      "3": "400 g",
+      "6": "800 g"
+     },
+     "item": "Pork tenderloin 🐷",
+     "key": "pork"
+    },
+    {
+     "name": "Chorizo, Sarta type",
+     "qty": {
+      "3": "1",
+      "6": "1 or 2"
+     },
+     "item": "Stewing chorizo 🥘",
+     "key": "chorizo"
+    },
+    {
+     "name": "Diced ham or pancetta",
+     "qty": {
+      "3": "½ pack",
+      "6": "1 pack"
+     },
+     "item": "Diced ham / pancetta 🥓",
+     "new": true,
+     "section": "Meat",
+     "key": "ham"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "3": "1 medium",
+      "6": "1 large"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Red bell pepper",
+     "qty": {
+      "3": "½",
+      "6": "1"
+     },
+     "item": "Bell peppers 🫑",
+     "key": "pepper"
+    },
+    {
+     "name": "Carrots",
+     "qty": {
+      "3": "1 large",
+      "6": "2 large"
+     },
+     "item": "Carrots 🥕",
+     "key": "carrots"
+    },
+    {
+     "name": "Potatoes",
+     "qty": {
+      "3": "1 medium",
+      "6": "2 medium"
+     },
+     "item": "Potatoes 🥔",
+     "key": "potatoes"
+    },
+    {
+     "name": "Pumpkin",
+     "qty": {
+      "3": "350 g",
+      "6": "700 g"
+     },
+     "item": "Pumpkin 🎃",
+     "key": "pumpkin"
+    },
+    {
+     "name": "Chicken broth",
+     "qty": {
+      "3": "0.75 to 1 L",
+      "6": "1.5 to 2 L"
+     },
+     "item": "Chicken broth 🍲",
+     "key": "broth"
+    },
+    {
+     "name": "Crushed tomato",
+     "qty": {
+      "3": "100 ml",
+      "6": "200 ml"
+     },
+     "item": "Tomato sauce 🥫",
+     "key": "tomato"
+    },
+    {
+     "name": "Paprika, sweet or Vera",
+     "qty": {
+      "3": "½ tsp",
+      "6": "1 tsp"
+     },
+     "item": "Smoked paprika 🌶️",
+     "key": "paprika"
+    },
+    {
+     "name": "Bay leaf",
+     "qty": {
+      "3": "1",
+      "6": "1 or 2"
+     },
+     "item": "Bay leaves 🍂",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "bay"
+    },
+    {
+     "name": "Fresh parsley",
+     "qty": {
+      "3": "a small handful",
+      "6": "a handful"
+     },
+     "item": "Fresh parsley 🌿",
+     "key": "parsley"
+    },
+    {
+     "name": "Lemon, for soaking",
+     "qty": {
+      "3": "a little",
+      "6": "a little"
+     },
+     "item": "Lemons 🍋",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "lemon"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "3": "a little",
+      "6": "a little"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt and pepper",
+     "qty": {
+      "3": "to taste",
+      "6": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    },
+    {
+     "name": "Freezer bags, 1 L",
+     "qty": {
+      "3": "if needed",
+      "6": "if needed"
+     },
+     "item": "Freezer bags 🛍️",
+     "new": true,
+     "section": "House supplies",
+     "key": "bags",
+     "noStep": true
+    }
+   ],
+   "steps": [
+    "Brown the {pork}, {chorizo} and {ham} in the {oil}. Take them out and leave the fat in the pot.",
+    "Cook the {onion} and {pepper} in that fat until soft, then add the {carrots}.",
+    "Stir in the {paprika} quickly, add the {tomato} and reduce for 3 minutes.",
+    "Return the meat. Add the drained {lentils} and the {bay|bay leaf}, and cover with the {broth}.",
+    "When it boils, lower to medium-low and cook 10 to 12 minutes with the lid ajar.",
+    "Add the {potatoes} and {pumpkin} and cook 10 more minutes, until the potato is tender but firm.",
+    "Turn off the heat, stir in the {parsley}, and taste for {salt|salt and pepper}. Rest 15 minutes uncovered."
+   ],
+   "keep": "Fridge 3 days, freezer 3 months.",
+   "notes": [],
+   "diet": "meat",
+   "portions": [
+    "3",
+    "6"
+   ],
+   "defaultPortions": "6",
+   "portionLabels": {
+    "3": "3",
+    "6": "6 to 7"
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "onion",
+      "pepper"
+     ],
+     "cut": "chop very fine"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "chorizo"
+     ],
+     "cut": "1 cm slices"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "pork"
+     ],
+     "cut": "2 cm cubes, no smaller; cut it last"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "carrots"
+     ],
+     "cut": "0.5 cm slices or half moons"
+    },
+    {
+     "whileStep": 5,
+     "ingredients": [
+      "potatoes",
+      "pumpkin"
+     ],
+     "cut": "2 cm cubes, snapping the potato at the end of each cut to release starch"
+    },
+    {
+     "whileStep": 6,
+     "ingredients": [
+      "parsley"
+     ],
+     "cut": "chop"
+    }
+   ],
+   "nightBefore": "Soak the lentils in water with {lemon}, and thaw the pork in the fridge."
+  },
+  {
+   "id": "lentil-coconut-dal",
+   "name": "Creamy lentil and coconut dal",
+   "emoji": "🥥",
+   "minutes": 40,
+   "tags": [
+    "Batch cooking",
+    "Freezes",
+    "Lunchbox"
+   ],
+   "status": "your own recipe",
+   "diet": "vegetarian",
+   "portions": [
+    "5",
+    "10"
+   ],
+   "defaultPortions": "5",
+   "ingredients": [
+    {
+     "name": "Pardina lentils, dry",
+     "qty": {
+      "5": "400 g",
+      "10": "800 g"
+     },
+     "item": "Lentils 🫘",
+     "key": "lentils"
+    },
+    {
+     "name": "Lemon, for soaking and to finish",
+     "qty": {
+      "5": "1",
+      "10": "2"
+     },
+     "item": "Lemons 🍋",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "lemon"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "5": "1 medium",
+      "10": "2 medium"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "5": "3 cloves",
+      "10": "6 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Curry powder",
+     "qty": {
+      "5": "2 heaped tsp (or 1 level tbsp)",
+      "10": "4 heaped tsp (or 2 level tbsp)"
+     },
+     "item": "Garam masala / curry 🍛",
+     "key": "curry"
+    },
+    {
+     "name": "Black pepper or cinnamon, optional",
+     "qty": {
+      "5": "a tiny pinch",
+      "10": "a tiny pinch"
+     },
+     "item": null,
+     "key": "spice"
+    },
+    {
+     "name": "Crushed tomato",
+     "qty": {
+      "5": "200 g",
+      "10": "400 g"
+     },
+     "item": "Tomato sauce 🥫",
+     "key": "tomato"
+    },
+    {
+     "name": "Coconut milk",
+     "qty": {
+      "5": "1 can, 400 ml",
+      "10": "2 cans, 800 ml"
+     },
+     "item": "Coconut milk 🥥",
+     "key": "coconut"
+    },
+    {
+     "name": "Vegetable broth or water",
+     "qty": {
+      "5": "600 ml",
+      "10": "1200 ml"
+     },
+     "item": "Vegetable broth 🍲",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "broth"
+    },
+    {
+     "name": "Fresh parsley or cilantro",
+     "qty": {
+      "5": "a handful",
+      "10": "a handful"
+     },
+     "item": "Fresh parsley 🌿",
+     "key": "parsley"
+    },
+    {
+     "name": "Olive or sunflower oil",
+     "qty": {
+      "5": "2 tbsp",
+      "10": "3 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt",
+     "qty": {
+      "5": "to taste",
+      "10": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    },
+    {
+     "name": "Freezer bags, 1 L",
+     "qty": {
+      "5": "if needed",
+      "10": "if needed"
+     },
+     "item": "Freezer bags 🛍️",
+     "new": true,
+     "section": "House supplies",
+     "key": "bags",
+     "noStep": true
+    }
+   ],
+   "steps": [
+    "Heat the {oil} in a wide pot over medium heat. Cook the {onion} with a pinch of {salt} until translucent, about 7 minutes. Add the {garlic} for 1 minute, without burning it.",
+    "Lower the heat a little, add the {curry|curry powder} and the {spice|pepper or cinnamon}, and stir quickly for 30 to 45 seconds.",
+    "Add the {tomato}, mix well and cook about 3 minutes, until it reduces slightly.",
+    "Add the {lentils}, drained and rinsed, the {coconut|coconut milk} and the {broth}. Bring to a boil, then lower to medium-low and cook 15 to 20 minutes, half covered, stirring now and then so it does not stick, until the lentils are tender.",
+    "Turn off the heat. Mash a couple of ladles of lentils against the side of the pot to thicken the sauce. Add a splash of {lemon|lemon juice} and the {parsley}."
+   ],
+   "keep": "Fridge 3 days, freezer 3 months. Cool it before bagging, but no more than 2 hours at room temperature: spreading it in a wide dish is faster. Freeze it flat, in thin layers, in 1 L bags.",
+   "notes": [
+    "At work: add 2 or 3 tbsp of water before microwaving, and stir halfway to make it creamy again.",
+    "10 portions need a large pot and more time to come to the boil."
+   ],
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "onion"
+     ],
+     "cut": "chop fine"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "garlic"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": 4,
+     "ingredients": [
+      "parsley"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": 4,
+     "ingredients": [
+      "lemon"
+     ],
+     "cut": "squeeze"
+    }
+   ],
+   "nightBefore": "10 to 12 hours before, cover the lentils with plenty of water and a splash of lemon juice."
+  },
+  {
+   "id": "coconut-chicken-curry",
+   "name": "Coconut chicken curry",
+   "emoji": "🍛",
+   "minutes": 35,
+   "tags": [
+    "Batch cooking",
+    "Freezes"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Boneless chicken thighs or breast",
+     "qty": {
+      "4": "700 g",
+      "8": "1400 g"
+     },
+     "item": "Chicken 🐔",
+     "key": "chicken"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "4": "1 large",
+      "8": "2 large"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "4": "2 cloves",
+      "8": "4 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Fresh ginger",
+     "qty": {
+      "4": "2 cm",
+      "8": "4 cm"
+     },
+     "item": "Ginger 🫚",
+     "key": "ginger"
+    },
+    {
+     "name": "Curry powder",
+     "qty": {
+      "4": "2 tbsp (or 1 tbsp garam masala)",
+      "8": "4 tbsp (or 2 tbsp garam masala)"
+     },
+     "item": "Garam masala / curry 🍛",
+     "key": "curry"
+    },
+    {
+     "name": "Turmeric",
+     "qty": {
+      "4": "1 tsp",
+      "8": "2 tsp"
+     },
+     "item": "Turmeric 🟠",
+     "key": "turmeric"
+    },
+    {
+     "name": "Cumin",
+     "qty": {
+      "4": "½ tsp",
+      "8": "1 tsp"
+     },
+     "item": "Cumin 🧂",
+     "key": "cumin"
+    },
+    {
+     "name": "Crushed tomato",
+     "qty": {
+      "4": "100 ml",
+      "8": "200 ml"
+     },
+     "item": "Tomato sauce 🥫",
+     "key": "tomato"
+    },
+    {
+     "name": "Coconut milk",
+     "qty": {
+      "4": "1 can, 400 ml",
+      "8": "2 cans, 800 ml"
+     },
+     "item": "Coconut milk 🥥",
+     "key": "coconut"
+    },
+    {
+     "name": "Broccoli",
+     "qty": {
+      "4": "1 head, about 350 g",
+      "8": "2 heads, about 700 g"
+     },
+     "item": "Broccoli 🥦",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "broccoli"
+    },
+    {
+     "name": "Basmati rice cups",
+     "qty": {
+      "4": "4",
+      "8": "8"
+     },
+     "item": "Rice 🍚",
+     "key": "rice"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "4": "2 tbsp",
+      "8": "4 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt",
+     "qty": {
+      "4": "to taste",
+      "8": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    }
+   ],
+   "steps": [
+    "Season the {chicken} with {salt} and brown it in the {oil} over high heat for 5 minutes. Take it out; it does not need to be cooked through yet.",
+    "Cook the {onion} in the same pan for 8 minutes. Add the {garlic} and {ginger} for 1 minute.",
+    "Lower the heat, add the {curry|curry powder}, {turmeric} and {cumin}, and stir for 30 seconds. Add the {tomato} and cook 2 minutes.",
+    "Add the {coconut|coconut milk} and return the chicken. Simmer gently for 12 to 15 minutes, until the chicken reaches 74 °C or is white all the way through.",
+    "In the last 5 minutes, steam or boil the {broccoli} for 4 minutes and heat the {rice|rice cups}.",
+    "Taste for salt and serve with the rice and broccoli."
+   ],
+   "keep": "Fridge 3 days, freezer 3 months. Freeze only the curry; make the rice and broccoli fresh.",
+   "notes": [
+    "Thighs stay juicier than breast after freezing.",
+    "If the sauce looks split after thawing, stir it while reheating.",
+    "8 portions need a large pot: brown in batches and allow 10 to 15 extra minutes."
+   ],
+   "diet": "meat",
+   "portions": [
+    "4",
+    "8"
+   ],
+   "defaultPortions": "4",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Boneless chicken thighs or breast",
+      "Cooked chickpeas, jar"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Cooked chickpeas, jar",
+      "qty": {
+       "4": "2 jars, about 400 g drained each",
+       "8": "4 jars, about 400 g drained each"
+      },
+      "item": "Chickpeas 🫘",
+      "new": true,
+      "section": "Cans & eggs",
+      "key": "chickpeas"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "4": "1 large",
+       "8": "2 large"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "4": "2 cloves",
+       "8": "4 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Fresh ginger",
+      "qty": {
+       "4": "2 cm",
+       "8": "4 cm"
+      },
+      "item": "Ginger 🫚",
+      "key": "ginger"
+     },
+     {
+      "name": "Curry powder",
+      "qty": {
+       "4": "2 tbsp (or 1 tbsp garam masala)",
+       "8": "4 tbsp (or 2 tbsp garam masala)"
+      },
+      "item": "Garam masala / curry 🍛",
+      "key": "curry"
+     },
+     {
+      "name": "Turmeric",
+      "qty": {
+       "4": "1 tsp",
+       "8": "2 tsp"
+      },
+      "item": "Turmeric 🟠",
+      "key": "turmeric"
+     },
+     {
+      "name": "Cumin",
+      "qty": {
+       "4": "½ tsp",
+       "8": "1 tsp"
+      },
+      "item": "Cumin 🧂",
+      "key": "cumin"
+     },
+     {
+      "name": "Crushed tomato",
+      "qty": {
+       "4": "100 ml",
+       "8": "200 ml"
+      },
+      "item": "Tomato sauce 🥫",
+      "key": "tomato"
+     },
+     {
+      "name": "Coconut milk",
+      "qty": {
+       "4": "1 can, 400 ml",
+       "8": "2 cans, 800 ml"
+      },
+      "item": "Coconut milk 🥥",
+      "key": "coconut"
+     },
+     {
+      "name": "Broccoli",
+      "qty": {
+       "4": "1 head, about 350 g",
+       "8": "2 heads, about 700 g"
+      },
+      "item": "Broccoli 🥦",
+      "new": true,
+      "section": "Fruit & veg",
+      "key": "broccoli"
+     },
+     {
+      "name": "Basmati rice cups",
+      "qty": {
+       "4": "4",
+       "8": "8"
+      },
+      "item": "Rice 🍚",
+      "key": "rice"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "4": "2 tbsp",
+       "8": "4 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     },
+     {
+      "name": "Salt",
+      "qty": {
+       "4": "to taste",
+       "8": "to taste"
+      },
+      "item": null,
+      "key": "salt"
+     }
+    ],
+    "steps": [
+     "Cook the {onion} in the {oil} for 8 minutes. Add the {garlic} and {ginger} for 1 minute.",
+     "Lower the heat, add the {curry|curry powder}, {turmeric} and {cumin}, and stir for 30 seconds. Add the {tomato} and cook 2 minutes.",
+     "Add the {coconut|coconut milk} and the {chickpeas}. Simmer gently for 12 to 15 minutes, until the sauce thickens.",
+     "In the last 5 minutes, steam or boil the {broccoli} for 4 minutes and heat the {rice|rice cups}.",
+     "Season with {salt} and serve with the rice and broccoli."
+    ],
+    "keep": "Fridge 3 days, freezer 3 months. Freeze only the curry; make the rice and broccoli fresh.",
+    "notes": [],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "onion"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "garlic",
+       "ginger"
+      ],
+      "cut": "grate"
+     },
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "chickpeas"
+      ],
+      "cut": "rinse and drain"
+     },
+     {
+      "whileStep": 3,
+      "ingredients": [
+       "broccoli"
+      ],
+      "cut": "cut into florets"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "onion"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "chicken"
+     ],
+     "cut": "3 cm pieces; cut it last"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "garlic",
+      "ginger"
+     ],
+     "cut": "grate"
+    },
+    {
+     "whileStep": 4,
+     "ingredients": [
+      "broccoli"
+     ],
+     "cut": "cut into florets"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "lentils-vegetables",
+   "name": "Lentils with vegetables",
+   "emoji": "🥕",
+   "minutes": 45,
+   "tags": [
+    "Batch cooking",
+    "Freezes"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Cooked lentils, jar",
+     "qty": {
+      "2": "1 jar, about 400 g drained",
+      "4": "2 jars, about 400 g drained each",
+      "6": "3 jars, about 400 g drained each",
+      "8": "4 jars, about 400 g drained each"
+     },
+     "item": "Lentils 🫘",
+     "key": "lentils"
+    },
+    {
+     "name": "Diced ham",
+     "qty": {
+      "2": "75 g",
+      "4": "150 g",
+      "6": "225 g",
+      "8": "300 g"
+     },
+     "item": "Diced ham / pancetta 🥓",
+     "new": true,
+     "section": "Meat",
+     "key": "ham"
+    },
+    {
+     "name": "Mild chorizo",
+     "qty": {
+      "2": "40 g",
+      "4": "80 g",
+      "6": "120 g",
+      "8": "160 g"
+     },
+     "item": "Stewing chorizo 🥘",
+     "key": "chorizo"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "2": "½",
+      "4": "1",
+      "6": "1½",
+      "8": "2"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "2": "1 clove",
+      "4": "2 cloves",
+      "6": "3 cloves",
+      "8": "4 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Carrots",
+     "qty": {
+      "2": "1",
+      "4": "2",
+      "6": "3",
+      "8": "4"
+     },
+     "item": "Carrots 🥕",
+     "key": "carrots"
+    },
+    {
+     "name": "Zucchini",
+     "qty": {
+      "2": "½",
+      "4": "1",
+      "6": "1½",
+      "8": "2"
+     },
+     "item": "Zucchini 🥒",
+     "key": "zucchini"
+    },
+    {
+     "name": "Potatoes",
+     "qty": {
+      "2": "1 medium",
+      "4": "2 medium",
+      "6": "3 medium",
+      "8": "4 medium"
+     },
+     "item": "Potatoes 🥔",
+     "key": "potatoes"
+    },
+    {
+     "name": "Crushed tomato",
+     "qty": {
+      "2": "50 ml",
+      "4": "100 ml",
+      "6": "150 ml",
+      "8": "200 ml"
+     },
+     "item": "Tomato sauce 🥫",
+     "key": "tomato"
+    },
+    {
+     "name": "Chicken broth",
+     "qty": {
+      "2": "350 ml",
+      "4": "700 ml",
+      "6": "1050 ml",
+      "8": "1400 ml"
+     },
+     "item": "Chicken broth 🍲",
+     "key": "broth"
+    },
+    {
+     "name": "Paprika, sweet or Vera",
+     "qty": {
+      "2": "½ tsp",
+      "4": "1 tsp",
+      "6": "1½ tsp",
+      "8": "2 tsp"
+     },
+     "item": "Smoked paprika 🌶️",
+     "key": "paprika"
+    },
+    {
+     "name": "Bay leaf",
+     "qty": {
+      "2": "1",
+      "4": "1",
+      "6": "2",
+      "8": "2"
+     },
+     "item": "Bay leaves 🍂",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "bay"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "1 tbsp",
+      "4": "1 tbsp",
+      "6": "1½ tbsp",
+      "8": "2 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    }
+   ],
+   "steps": [
+    "Brown the {ham} and {chorizo} in the {oil} for 3 minutes.",
+    "Add the {onion} and {carrots} and cook 8 minutes. Add the {garlic} for 1 minute.",
+    "Take the pot off the heat, stir in the {paprika}, then add the {tomato} and cook 2 minutes.",
+    "Add the {potatoes}, {broth} and {bay|bay leaf}. Simmer 12 minutes.",
+    "Add the {zucchini} and the {lentils}. Simmer 8 minutes, until the potato is tender.",
+    "Taste before adding salt: the ham, chorizo and broth already have it."
+   ],
+   "keep": "Fridge 3 days, freezer 3 months. Potatoes turn grainy when frozen: leave them out of those portions.",
+   "notes": [
+    "For 4 portions with dry pardina lentils, use 300 g and more broth. Add them with the broth, before the potato, and start tasting at 25 minutes.",
+    "6 or 8 portions need a large pot: brown in batches and allow 10 to 15 extra minutes."
+   ],
+   "diet": "meat",
+   "portions": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "defaultPortions": "4",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Diced ham",
+      "Sliced mushrooms"
+     ],
+     [
+      "Mild chorizo",
+      null
+     ],
+     [
+      "Chicken broth",
+      "Vegetable broth"
+     ],
+     [
+      "Paprika, sweet or Vera",
+      "Smoked paprika (Vera)"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Cooked lentils, jar",
+      "qty": {
+       "2": "1 jar, about 400 g drained",
+       "4": "2 jars, about 400 g drained each",
+       "6": "3 jars, about 400 g drained each",
+       "8": "4 jars, about 400 g drained each"
+      },
+      "item": "Lentils 🫘",
+      "key": "lentils"
+     },
+     {
+      "name": "Sliced mushrooms",
+      "qty": {
+       "2": "125 g",
+       "4": "250 g",
+       "6": "375 g",
+       "8": "500 g"
+      },
+      "item": "Mushrooms 🍄",
+      "new": true,
+      "section": "Fruit & veg",
+      "key": "mushrooms"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "2": "½",
+       "4": "1",
+       "6": "1½",
+       "8": "2"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "2": "1 clove",
+       "4": "2 cloves",
+       "6": "3 cloves",
+       "8": "4 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Carrots",
+      "qty": {
+       "2": "1",
+       "4": "2",
+       "6": "3",
+       "8": "4"
+      },
+      "item": "Carrots 🥕",
+      "key": "carrots"
+     },
+     {
+      "name": "Zucchini",
+      "qty": {
+       "2": "½",
+       "4": "1",
+       "6": "1½",
+       "8": "2"
+      },
+      "item": "Zucchini 🥒",
+      "key": "zucchini"
+     },
+     {
+      "name": "Potatoes",
+      "qty": {
+       "2": "1 medium",
+       "4": "2 medium",
+       "6": "3 medium",
+       "8": "4 medium"
+      },
+      "item": "Potatoes 🥔",
+      "key": "potatoes"
+     },
+     {
+      "name": "Crushed tomato",
+      "qty": {
+       "2": "50 ml",
+       "4": "100 ml",
+       "6": "150 ml",
+       "8": "200 ml"
+      },
+      "item": "Tomato sauce 🥫",
+      "key": "tomato"
+     },
+     {
+      "name": "Vegetable broth",
+      "qty": {
+       "2": "350 ml",
+       "4": "700 ml",
+       "6": "1050 ml",
+       "8": "1400 ml"
+      },
+      "item": "Vegetable broth 🍲",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "broth"
+     },
+     {
+      "name": "Smoked paprika (Vera)",
+      "qty": {
+       "2": "1 tsp",
+       "4": "2 tsp",
+       "6": "3 tsp",
+       "8": "4 tsp"
+      },
+      "item": "Smoked paprika 🌶️",
+      "key": "paprika"
+     },
+     {
+      "name": "Bay leaf",
+      "qty": {
+       "2": "1",
+       "4": "1",
+       "6": "2",
+       "8": "2"
+      },
+      "item": "Bay leaves 🍂",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "bay"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "1 tbsp",
+       "4": "1 tbsp",
+       "6": "1½ tbsp",
+       "8": "2 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     }
+    ],
+    "steps": [
+     "Brown the {mushrooms} in the {oil} over high heat for 5 minutes, until their water is gone.",
+     "Add the {onion} and {carrots} and cook 8 minutes. Add the {garlic} for 1 minute.",
+     "Take the pot off the heat, stir in the {paprika}, then add the {tomato} and cook 2 minutes.",
+     "Add the {potatoes}, {broth} and {bay|bay leaf}. Simmer 12 minutes.",
+     "Add the {zucchini} and the {lentils}. Simmer 8 minutes, until the potato is tender.",
+     "Taste for salt: this version will need some."
+    ],
+    "keep": "Fridge 3 days, freezer 3 months. Potatoes turn grainy when frozen: leave them out of those portions.",
+    "notes": [
+     "Use Vera paprika here: its smoke replaces the chorizo flavour."
+    ],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "onion"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": null,
+      "ingredients": [
+       "carrots"
+      ],
+      "cut": "thin slices"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "garlic"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "potatoes"
+      ],
+      "cut": "2 cm cubes"
+     },
+     {
+      "whileStep": 4,
+      "ingredients": [
+       "zucchini"
+      ],
+      "cut": "2 cm cubes"
+     },
+     {
+      "whileStep": 4,
+      "ingredients": [
+       "lentils"
+      ],
+      "cut": "rinse and drain"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "onion"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "carrots"
+     ],
+     "cut": "thin slices"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "chorizo"
+     ],
+     "cut": "slice"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "garlic"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "potatoes"
+     ],
+     "cut": "2 cm cubes"
+    },
+    {
+     "whileStep": 4,
+     "ingredients": [
+      "zucchini"
+     ],
+     "cut": "2 cm cubes"
+    },
+    {
+     "whileStep": 4,
+     "ingredients": [
+      "lentils"
+     ],
+     "cut": "rinse and drain"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "beef-stir-fry",
+   "name": "Beef and vegetable stir-fry",
+   "emoji": "🥩",
+   "minutes": 25,
+   "tags": [
+    "Quick dinner",
+    "Lunchbox"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Beef strips",
+     "qty": {
+      "2": "300 g",
+      "4": "600 g"
+     },
+     "item": "Beef strips 🥩",
+     "new": true,
+     "section": "Meat",
+     "key": "beef"
+    },
+    {
+     "name": "Peppers, three colours",
+     "qty": {
+      "2": "half of each",
+      "4": "1 of each"
+     },
+     "item": "Bell peppers 🫑",
+     "key": "peppers"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "2": "1",
+      "4": "2"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "2": "1 clove",
+      "4": "2 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Fresh ginger",
+     "qty": {
+      "2": "1 cm",
+      "4": "2 cm"
+     },
+     "item": "Ginger 🫚",
+     "key": "ginger"
+    },
+    {
+     "name": "Rice noodles",
+     "qty": {
+      "2": "120 g",
+      "4": "240 g"
+     },
+     "item": "Rice noodles 🍜",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "noodles"
+    },
+    {
+     "name": "Soy sauce",
+     "qty": {
+      "2": "3 tbsp",
+      "4": "6 tbsp"
+     },
+     "item": "Soy sauce 🍶",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "soy"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "2 tbsp",
+      "4": "4 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    }
+   ],
+   "steps": [
+    "Mix the {beef} with a third of the {soy|soy sauce}.",
+    "Soak or boil the {noodles} for the time on the packet. Drain and rinse them in cold water.",
+    "Heat half the {oil} until very hot. Sear the beef in batches, 1 to 2 minutes each, and take it out.",
+    "Add the rest of the {oil} and stir-fry the {peppers} and {onion} for 4 to 5 minutes, so they stay crisp. Add the {garlic} and {ginger} for 30 seconds.",
+    "Return the beef, add the noodles and the remaining {soy|soy sauce}, and toss for 1 minute."
+   ],
+   "keep": "Fridge 3 days. Better not frozen.",
+   "notes": [
+    "Do not add salt: the soy sauce is enough.",
+    "If the pan is crowded, the beef boils instead of browning."
+   ],
+   "diet": "meat",
+   "portions": [
+    "2",
+    "4"
+   ],
+   "defaultPortions": "2",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Beef strips",
+      "Firm tofu"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Firm tofu",
+      "qty": {
+       "2": "300 g",
+       "4": "600 g"
+      },
+      "item": "Tofu 🧊",
+      "new": true,
+      "section": "Cheese & dairy",
+      "key": "tofu"
+     },
+     {
+      "name": "Peppers, three colours",
+      "qty": {
+       "2": "half of each",
+       "4": "1 of each"
+      },
+      "item": "Bell peppers 🫑",
+      "key": "peppers"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "2": "1",
+       "4": "2"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "2": "1 clove",
+       "4": "2 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Fresh ginger",
+      "qty": {
+       "2": "1 cm",
+       "4": "2 cm"
+      },
+      "item": "Ginger 🫚",
+      "key": "ginger"
+     },
+     {
+      "name": "Rice noodles",
+      "qty": {
+       "2": "120 g",
+       "4": "240 g"
+      },
+      "item": "Rice noodles 🍜",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "noodles"
+     },
+     {
+      "name": "Soy sauce",
+      "qty": {
+       "2": "3 tbsp",
+       "4": "6 tbsp"
+      },
+      "item": "Soy sauce 🍶",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "soy"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "2 tbsp",
+       "4": "4 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     }
+    ],
+    "steps": [
+     "Mix the {tofu} with a third of the {soy|soy sauce}.",
+     "Soak or boil the {noodles} for the time on the packet. Drain and rinse them in cold water.",
+     "Heat half the {oil} until very hot. Brown the tofu for 6 to 8 minutes, turning it gently, and take it out.",
+     "Add the rest of the {oil} and stir-fry the {peppers} and {onion} for 4 to 5 minutes, so they stay crisp. Add the {garlic} and {ginger} for 30 seconds.",
+     "Return the tofu, add the noodles and the remaining {soy|soy sauce}, and toss for 1 minute."
+    ],
+    "keep": "Fridge 3 days. Better not frozen.",
+    "notes": [
+     "Do not add salt: the soy sauce is enough."
+    ],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "tofu"
+      ],
+      "cut": "press dry with kitchen paper, then 2 cm cubes"
+     },
+     {
+      "whileStep": null,
+      "ingredients": [
+       "peppers",
+       "onion"
+      ],
+      "cut": "cut into strips"
+     },
+     {
+      "whileStep": null,
+      "ingredients": [
+       "garlic",
+       "ginger"
+      ],
+      "cut": "chop fine"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "peppers",
+      "onion"
+     ],
+     "cut": "cut into strips"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "garlic",
+      "ginger"
+     ],
+     "cut": "chop fine"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "beef"
+     ],
+     "cut": "check the strips are bite size; do it last"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "baked-salmon-potatoes",
+   "name": "Baked salmon with potatoes and asparagus",
+   "emoji": "🐟",
+   "minutes": 40,
+   "tags": [
+    "Quick dinner"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Salmon fillets",
+     "qty": {
+      "1": "1, about 150 g",
+      "2": "2, about 150 g each",
+      "4": "4, about 150 g each"
+     },
+     "item": "Salmon 🐟",
+     "new": true,
+     "section": "Frozen",
+     "key": "salmon"
+    },
+    {
+     "name": "Potatoes",
+     "qty": {
+      "1": "200 g",
+      "2": "400 g",
+      "4": "800 g"
+     },
+     "item": "Potatoes 🥔",
+     "key": "potatoes"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "1": "¼",
+      "2": "½",
+      "4": "1"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Green asparagus",
+     "qty": {
+      "1": "½ bunch, about 100 g",
+      "2": "1 bunch, about 200 g",
+      "4": "2 bunches, about 400 g"
+     },
+     "item": "Asparagus 🌱",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "asparagus"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "1": "1 clove",
+      "2": "2 cloves",
+      "4": "4 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Lemon",
+     "qty": {
+      "1": "a squeeze",
+      "2": "½",
+      "4": "1"
+     },
+     "item": "Lemons 🍋",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "lemon"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "1": "1½ tbsp",
+      "2": "3 tbsp",
+      "4": "6 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt and pepper",
+     "qty": {
+      "1": "to taste",
+      "2": "to taste",
+      "4": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    }
+   ],
+   "steps": [
+    "Heat the oven to 200 °C.",
+    "Microwave the {potatoes} and {onion}, covered, with a splash of water for 5 minutes.",
+    "Spread them on a tray with baking paper, with the {garlic}, two thirds of the {oil} and {salt|salt and pepper}. Bake 15 minutes.",
+    "Coat the {asparagus} in the remaining {oil}. Put it on the tray, with the {salmon} on top of the potatoes.",
+    "Bake 12 to 14 minutes, until the salmon flakes easily or reaches 63 °C.",
+    "Finish with the {lemon|lemon juice}."
+   ],
+   "keep": "Best on the day. Fridge 1 day.",
+   "notes": [
+    "Without the microwave step, bake the potatoes about 25 minutes before adding the salmon.",
+    "The oven smells less than a frying pan, but not zero."
+   ],
+   "diet": "fish",
+   "portions": [
+    "1",
+    "2",
+    "4"
+   ],
+   "defaultPortions": "2",
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "potatoes"
+     ],
+     "cut": "0.5 cm slices"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "onion"
+     ],
+     "cut": "thin slices"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "garlic"
+     ],
+     "cut": "crush lightly, no need to chop"
+    },
+    {
+     "whileStep": 3,
+     "ingredients": [
+      "asparagus"
+     ],
+     "cut": "snap off the woody ends"
+    }
+   ],
+   "nightBefore": "If the salmon is frozen, thaw it in the fridge."
+  },
+  {
+   "id": "chicken-meatballs-sauce",
+   "name": "Chicken meatballs in tomato sauce",
+   "emoji": "🧆",
+   "minutes": 45,
+   "tags": [
+    "Batch cooking",
+    "Freezes"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Chicken or turkey meatballs",
+     "qty": {
+      "2": "about 300 g",
+      "4": "about 600 g",
+      "6": "about 900 g",
+      "8": "about 1200 g"
+     },
+     "item": "Chicken meatballs 🧆",
+     "new": true,
+     "section": "Meat",
+     "key": "meatballs"
+    },
+    {
+     "name": "Fried tomato sauce, artisan style",
+     "qty": {
+      "2": "200 g",
+      "4": "400 g",
+      "6": "600 g",
+      "8": "800 g"
+     },
+     "item": "Artisan fried tomato sauce 🫙",
+     "key": "sauce"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "2": "½",
+      "4": "1",
+      "6": "1½",
+      "8": "2"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "2": "1 clove",
+      "4": "2 cloves",
+      "6": "3 cloves",
+      "8": "4 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Chicken broth",
+     "qty": {
+      "2": "75 ml",
+      "4": "150 ml",
+      "6": "225 ml",
+      "8": "300 ml"
+     },
+     "item": "Chicken broth 🍲",
+     "key": "broth"
+    },
+    {
+     "name": "Potatoes, for the mash",
+     "qty": {
+      "2": "400 g",
+      "4": "800 g",
+      "6": "1200 g",
+      "8": "1600 g"
+     },
+     "item": "Potatoes 🥔",
+     "key": "potatoes"
+    },
+    {
+     "name": "Butter",
+     "qty": {
+      "2": "20 g",
+      "4": "40 g",
+      "6": "60 g",
+      "8": "80 g"
+     },
+     "item": "Butter 🧈",
+     "key": "butter"
+    },
+    {
+     "name": "Milk",
+     "qty": {
+      "2": "75 ml",
+      "4": "150 ml",
+      "6": "225 ml",
+      "8": "300 ml"
+     },
+     "item": "Milk 🥛",
+     "new": true,
+     "section": "Cheese & dairy",
+     "key": "milk"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "1 tbsp",
+      "4": "2 tbsp",
+      "6": "2 tbsp",
+      "8": "3 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt and pepper",
+     "qty": {
+      "2": "to taste",
+      "4": "to taste",
+      "6": "to taste",
+      "8": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    }
+   ],
+   "steps": [
+    "Boil the {potatoes} in salted water for 15 to 20 minutes.",
+    "Meanwhile, brown the {meatballs} in the {oil} for 6 to 8 minutes, turning them. Take them out.",
+    "Cook the {onion} in the same pan for 8 minutes. Add the {garlic} for 1 minute.",
+    "Add the {sauce|tomato sauce} and {broth}, then return the meatballs. Simmer 12 to 15 minutes, until they reach 74 °C or show no pink inside.",
+    "Drain the potatoes and mash them with the {butter} and hot {milk}. Season with {salt|salt and pepper} and serve."
+   ],
+   "keep": "Fridge 3 days, freezer 3 months. Freeze the meatballs in sauce; make the mash fresh.",
+   "notes": [
+    "6 or 8 portions need a large pot: brown in batches and allow 10 to 15 extra minutes."
+   ],
+   "diet": "meat",
+   "portions": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "defaultPortions": "4",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Chicken or turkey meatballs",
+      "Vegetarian meatballs"
+     ],
+     [
+      "Chicken broth",
+      "Vegetable broth"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Vegetarian meatballs",
+      "qty": {
+       "2": "about 300 g",
+       "4": "about 600 g",
+       "6": "about 900 g",
+       "8": "about 1200 g"
+      },
+      "item": "Vegetarian meatballs 🧆",
+      "new": true,
+      "section": "Meat",
+      "key": "meatballs"
+     },
+     {
+      "name": "Fried tomato sauce, artisan style",
+      "qty": {
+       "2": "200 g",
+       "4": "400 g",
+       "6": "600 g",
+       "8": "800 g"
+      },
+      "item": "Artisan fried tomato sauce 🫙",
+      "key": "sauce"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "2": "½",
+       "4": "1",
+       "6": "1½",
+       "8": "2"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "2": "1 clove",
+       "4": "2 cloves",
+       "6": "3 cloves",
+       "8": "4 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Vegetable broth",
+      "qty": {
+       "2": "75 ml",
+       "4": "150 ml",
+       "6": "225 ml",
+       "8": "300 ml"
+      },
+      "item": "Vegetable broth 🍲",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "broth"
+     },
+     {
+      "name": "Potatoes, for the mash",
+      "qty": {
+       "2": "400 g",
+       "4": "800 g",
+       "6": "1200 g",
+       "8": "1600 g"
+      },
+      "item": "Potatoes 🥔",
+      "key": "potatoes"
+     },
+     {
+      "name": "Butter",
+      "qty": {
+       "2": "20 g",
+       "4": "40 g",
+       "6": "60 g",
+       "8": "80 g"
+      },
+      "item": "Butter 🧈",
+      "key": "butter"
+     },
+     {
+      "name": "Milk",
+      "qty": {
+       "2": "75 ml",
+       "4": "150 ml",
+       "6": "225 ml",
+       "8": "300 ml"
+      },
+      "item": "Milk 🥛",
+      "new": true,
+      "section": "Cheese & dairy",
+      "key": "milk"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "1 tbsp",
+       "4": "2 tbsp",
+       "6": "2 tbsp",
+       "8": "3 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     },
+     {
+      "name": "Salt and pepper",
+      "qty": {
+       "2": "to taste",
+       "4": "to taste",
+       "6": "to taste",
+       "8": "to taste"
+      },
+      "item": null,
+      "key": "salt"
+     }
+    ],
+    "steps": [
+     "Boil the {potatoes} in salted water for 15 to 20 minutes.",
+     "Meanwhile, brown the {meatballs|vegetarian meatballs} in the {oil} as the packet says. Take them out.",
+     "Cook the {onion} in the same pan for 8 minutes. Add the {garlic} for 1 minute.",
+     "Add the {sauce|tomato sauce} and {broth} and simmer 8 minutes. Return the meatballs for the last 5 minutes, so they do not fall apart.",
+     "Drain the potatoes and mash them with the {butter} and hot {milk}. Season with {salt|salt and pepper} and serve."
+    ],
+    "keep": "Fridge 3 days. Check the packet before freezing. Make the mash fresh.",
+    "notes": [],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "potatoes"
+      ],
+      "cut": "peel and cut into even chunks"
+     },
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "onion"
+      ],
+      "cut": "chop fine"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "garlic"
+      ],
+      "cut": "chop"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "potatoes"
+     ],
+     "cut": "peel and cut into even chunks"
+    },
+    {
+     "whileStep": 1,
+     "ingredients": [
+      "onion"
+     ],
+     "cut": "chop fine"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "garlic"
+     ],
+     "cut": "chop"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "mushroom-prawn-scramble",
+   "name": "Mushroom and prawn scramble",
+   "emoji": "🍤",
+   "minutes": 15,
+   "tags": [
+    "Quick dinner"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "qty": {
+      "1": "2",
+      "2": "4",
+      "4": "8"
+     },
+     "item": "Eggs 🥚",
+     "key": "eggs"
+    },
+    {
+     "name": "Frozen peeled prawns",
+     "qty": {
+      "1": "100 g",
+      "2": "200 g",
+      "4": "400 g"
+     },
+     "item": "Frozen prawns 🦐",
+     "new": true,
+     "section": "Frozen",
+     "key": "prawns"
+    },
+    {
+     "name": "Sliced mushrooms",
+     "qty": {
+      "1": "125 g",
+      "2": "250 g",
+      "4": "500 g"
+     },
+     "item": "Mushrooms 🍄",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "mushrooms"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "1": "1 clove",
+      "2": "2 cloves",
+      "4": "4 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Wholemeal bread",
+     "qty": {
+      "1": "1 slice",
+      "2": "2 slices",
+      "4": "4 slices"
+     },
+     "item": "Bread 🍞",
+     "key": "bread"
+    },
+    {
+     "name": "Fresh parsley",
+     "qty": {
+      "1": "a little",
+      "2": "a little",
+      "4": "a little"
+     },
+     "item": "Fresh parsley 🌿",
+     "key": "parsley"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "1": "1 tbsp",
+      "2": "2 tbsp",
+      "4": "4 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt and pepper",
+     "qty": {
+      "1": "to taste",
+      "2": "to taste",
+      "4": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    }
+   ],
+   "steps": [
+    "Cook the {mushrooms} in the {oil} over high heat for 5 to 6 minutes, until their water is gone.",
+    "Add the {garlic} and the {prawns}. Cook 2 to 3 minutes, until the prawns are pink and opaque.",
+    "Lower the heat, add the {eggs}, beaten with {salt|salt and pepper}, and stir slowly for 1 to 2 minutes until just set.",
+    "Take it off the heat, add the {parsley} and serve on the toasted {bread}."
+   ],
+   "keep": "Eat right away. Do not freeze.",
+   "notes": [
+    "It takes 10 minutes only if the prawns are already thawed."
+   ],
+   "diet": "fish",
+   "portions": [
+    "1",
+    "2",
+    "4"
+   ],
+   "defaultPortions": "2",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Frozen peeled prawns",
+      "More mushrooms and grated cheese"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Eggs",
+      "qty": {
+       "1": "2",
+       "2": "4",
+       "4": "8"
+      },
+      "item": "Eggs 🥚",
+      "key": "eggs"
+     },
+     {
+      "name": "Grated cheese",
+      "qty": {
+       "1": "20 g",
+       "2": "40 g",
+       "4": "80 g"
+      },
+      "item": "Grated cheese 🧀",
+      "key": "cheese"
+     },
+     {
+      "name": "Sliced mushrooms",
+      "qty": {
+       "1": "200 g",
+       "2": "400 g",
+       "4": "800 g"
+      },
+      "item": "Mushrooms 🍄",
+      "new": true,
+      "section": "Fruit & veg",
+      "key": "mushrooms"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "1": "1 clove",
+       "2": "2 cloves",
+       "4": "4 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Wholemeal bread",
+      "qty": {
+       "1": "1 slice",
+       "2": "2 slices",
+       "4": "4 slices"
+      },
+      "item": "Bread 🍞",
+      "key": "bread"
+     },
+     {
+      "name": "Fresh parsley",
+      "qty": {
+       "1": "a little",
+       "2": "a little",
+       "4": "a little"
+      },
+      "item": "Fresh parsley 🌿",
+      "key": "parsley"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "1": "1 tbsp",
+       "2": "2 tbsp",
+       "4": "4 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     },
+     {
+      "name": "Salt and pepper",
+      "qty": {
+       "1": "to taste",
+       "2": "to taste",
+       "4": "to taste"
+      },
+      "item": null,
+      "key": "salt"
+     }
+    ],
+    "steps": [
+     "Cook the {mushrooms} in the {oil} over high heat for 6 to 8 minutes, until their water is gone.",
+     "Add the {garlic} and cook 1 minute.",
+     "Lower the heat, add the {eggs}, beaten with {salt|salt and pepper}, and the {cheese}. Stir slowly for 1 to 2 minutes until just set.",
+     "Take it off the heat, add the {parsley} and serve on the toasted {bread}."
+    ],
+    "keep": "Eat right away. Do not freeze.",
+    "notes": [],
+    "prep": [
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "garlic",
+       "parsley"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "eggs"
+      ],
+      "cut": "beat with the salt"
+     },
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "bread"
+      ],
+      "cut": "toast"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "prawns"
+     ],
+     "cut": "dry well"
+    },
+    {
+     "whileStep": 1,
+     "ingredients": [
+      "garlic",
+      "parsley"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": 1,
+     "ingredients": [
+      "eggs"
+     ],
+     "cut": "beat with the salt"
+    },
+    {
+     "whileStep": 1,
+     "ingredients": [
+      "bread"
+     ],
+     "cut": "toast"
+    }
+   ],
+   "nightBefore": "Thaw the prawns in the fridge. If you forgot, put them in a sealed bag in cold water for about 15 minutes."
+  },
+  {
+   "id": "stuffed-peppers",
+   "name": "Stuffed peppers with meat",
+   "emoji": "🫑",
+   "minutes": 60,
+   "tags": [
+    "Batch cooking",
+    "Freezes"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Red bell peppers",
+     "qty": {
+      "2": "2 large",
+      "4": "4 large",
+      "6": "6 large",
+      "8": "8 large"
+     },
+     "item": "Bell peppers 🫑",
+     "key": "peppers"
+    },
+    {
+     "name": "Mixed ground meat, pork and beef",
+     "qty": {
+      "2": "250 g",
+      "4": "500 g",
+      "6": "750 g",
+      "8": "1000 g"
+     },
+     "item": "Ground meat 🥩",
+     "new": true,
+     "section": "Meat",
+     "key": "meat"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "2": "½",
+      "4": "1",
+      "6": "1½",
+      "8": "2"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "2": "1 clove",
+      "4": "2 cloves",
+      "6": "3 cloves",
+      "8": "4 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Crushed tomato",
+     "qty": {
+      "2": "75 ml",
+      "4": "150 ml",
+      "6": "225 ml",
+      "8": "300 ml"
+     },
+     "item": "Tomato sauce 🥫",
+     "key": "tomato"
+    },
+    {
+     "name": "Cooked rice",
+     "qty": {
+      "2": "about 65 g",
+      "4": "about 125 g",
+      "6": "about 190 g",
+      "8": "about 250 g"
+     },
+     "item": "Rice 🍚",
+     "key": "rice"
+    },
+    {
+     "name": "Grated cheese",
+     "qty": {
+      "2": "50 g",
+      "4": "100 g",
+      "6": "150 g",
+      "8": "200 g"
+     },
+     "item": "Grated cheese 🧀",
+     "key": "cheese"
+    },
+    {
+     "name": "Paprika, sweet or Vera",
+     "qty": {
+      "2": "½ tsp",
+      "4": "1 tsp",
+      "6": "1½ tsp",
+      "8": "2 tsp"
+     },
+     "item": "Smoked paprika 🌶️",
+     "key": "paprika"
+    },
+    {
+     "name": "Cumin",
+     "qty": {
+      "2": "¼ tsp",
+      "4": "½ tsp",
+      "6": "¾ tsp",
+      "8": "1 tsp"
+     },
+     "item": "Cumin 🧂",
+     "key": "cumin"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "1 tbsp",
+      "4": "2 tbsp",
+      "6": "3 tbsp",
+      "8": "4 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt and pepper",
+     "qty": {
+      "2": "to taste",
+      "4": "to taste",
+      "6": "to taste",
+      "8": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    }
+   ],
+   "steps": [
+    "Heat the oven to 200 °C. Coat the {peppers} with a little of the {oil} and bake 20 minutes, cut side up.",
+    "Meanwhile, cook the {onion} in the rest of the {oil} for 8 minutes. Add the {garlic} for 1 minute.",
+    "Add the {meat} and break it up. Cook about 8 minutes, until no pink is left (71 °C).",
+    "Stir in the {paprika}, {cumin} and {tomato} and cook 5 minutes, until it is no longer watery. Mix in the {rice} and season with {salt|salt and pepper}.",
+    "Fill the peppers, cover with the {cheese} and bake 15 minutes, until golden."
+   ],
+   "keep": "Fridge 3 days, freezer 3 months. It contains rice: put it in the fridge within 2 hours at most, and reheat only once.",
+   "notes": [
+    "For portions to freeze, add the cheese when reheating: frozen toppings go soggy.",
+    "6 or 8 portions need two oven trays and a large pan: allow 10 to 15 extra minutes."
+   ],
+   "diet": "meat",
+   "portions": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "defaultPortions": "4",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Mixed ground meat, pork and beef",
+      "Cooked lentils and mushrooms"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Red bell peppers",
+      "qty": {
+       "2": "2 large",
+       "4": "4 large",
+       "6": "6 large",
+       "8": "8 large"
+      },
+      "item": "Bell peppers 🫑",
+      "key": "peppers"
+     },
+     {
+      "name": "Cooked lentils, jar",
+      "qty": {
+       "2": "½ jar, about 200 g drained",
+       "4": "1 jar, about 400 g drained",
+       "6": "1½ jars, about 600 g drained",
+       "8": "2 jars, about 800 g drained"
+      },
+      "item": "Lentils 🫘",
+      "key": "lentils"
+     },
+     {
+      "name": "Mushrooms",
+      "qty": {
+       "2": "125 g",
+       "4": "250 g",
+       "6": "375 g",
+       "8": "500 g"
+      },
+      "item": "Mushrooms 🍄",
+      "new": true,
+      "section": "Fruit & veg",
+      "key": "mushrooms"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "2": "½",
+       "4": "1",
+       "6": "1½",
+       "8": "2"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "2": "1 clove",
+       "4": "2 cloves",
+       "6": "3 cloves",
+       "8": "4 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Crushed tomato",
+      "qty": {
+       "2": "75 ml",
+       "4": "150 ml",
+       "6": "225 ml",
+       "8": "300 ml"
+      },
+      "item": "Tomato sauce 🥫",
+      "key": "tomato"
+     },
+     {
+      "name": "Cooked rice",
+      "qty": {
+       "2": "about 65 g",
+       "4": "about 125 g",
+       "6": "about 190 g",
+       "8": "about 250 g"
+      },
+      "item": "Rice 🍚",
+      "key": "rice"
+     },
+     {
+      "name": "Grated cheese",
+      "qty": {
+       "2": "50 g",
+       "4": "100 g",
+       "6": "150 g",
+       "8": "200 g"
+      },
+      "item": "Grated cheese 🧀",
+      "key": "cheese"
+     },
+     {
+      "name": "Paprika, sweet or Vera",
+      "qty": {
+       "2": "½ tsp",
+       "4": "1 tsp",
+       "6": "1½ tsp",
+       "8": "2 tsp"
+      },
+      "item": "Smoked paprika 🌶️",
+      "key": "paprika"
+     },
+     {
+      "name": "Cumin",
+      "qty": {
+       "2": "¼ tsp",
+       "4": "½ tsp",
+       "6": "¾ tsp",
+       "8": "1 tsp"
+      },
+      "item": "Cumin 🧂",
+      "key": "cumin"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "1 tbsp",
+       "4": "2 tbsp",
+       "6": "3 tbsp",
+       "8": "4 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     },
+     {
+      "name": "Salt and pepper",
+      "qty": {
+       "2": "to taste",
+       "4": "to taste",
+       "6": "to taste",
+       "8": "to taste"
+      },
+      "item": null,
+      "key": "salt"
+     }
+    ],
+    "steps": [
+     "Heat the oven to 200 °C. Coat the {peppers} with a little of the {oil} and bake 20 minutes, cut side up.",
+     "Meanwhile, cook the {onion} in the rest of the {oil} for 8 minutes. Add the {garlic} for 1 minute.",
+     "Add the {mushrooms} and cook 8 minutes, until dry. Add the {lentils} and mash about a third of them.",
+     "Stir in the {paprika}, {cumin} and {tomato} and cook 5 minutes, until it is no longer watery. Mix in the {rice} and season with {salt|salt and pepper}.",
+     "Fill the peppers, cover with the {cheese} and bake 15 minutes, until golden."
+    ],
+    "keep": "Fridge 3 days, freezer 3 months. It contains rice: put it in the fridge within 2 hours at most, and reheat only once.",
+    "notes": [
+     "For portions to freeze, add the cheese when reheating: frozen toppings go soggy."
+    ],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "peppers"
+      ],
+      "cut": "halve lengthwise and remove the seeds"
+     },
+     {
+      "whileStep": 1,
+      "ingredients": [
+       "onion",
+       "garlic"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "mushrooms"
+      ],
+      "cut": "chop fine"
+     },
+     {
+      "whileStep": 3,
+      "ingredients": [
+       "lentils"
+      ],
+      "cut": "rinse and drain"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "peppers"
+     ],
+     "cut": "halve lengthwise and remove the seeds"
+    },
+    {
+     "whileStep": 1,
+     "ingredients": [
+      "onion",
+      "garlic"
+     ],
+     "cut": "chop"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "chickpeas-spinach-cod",
+   "name": "Chickpeas with spinach and cod",
+   "emoji": "🥬",
+   "minutes": 40,
+   "tags": [
+    "Batch cooking",
+    "Freezes"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Cooked chickpeas, jar",
+     "qty": {
+      "2": "1 jar, about 400 g drained",
+      "4": "2 jars, about 400 g drained each",
+      "6": "3 jars, about 400 g drained each",
+      "8": "4 jars, about 400 g drained each"
+     },
+     "item": "Chickpeas 🫘",
+     "new": true,
+     "section": "Cans & eggs",
+     "key": "chickpeas"
+    },
+    {
+     "name": "Desalted cod flakes",
+     "qty": {
+      "2": "150 g",
+      "4": "300 g",
+      "6": "450 g",
+      "8": "600 g"
+     },
+     "item": "Cod flakes 🐟",
+     "new": true,
+     "section": "Frozen",
+     "key": "cod"
+    },
+    {
+     "name": "Fresh spinach",
+     "qty": {
+      "2": "150 g",
+      "4": "300 g",
+      "6": "450 g",
+      "8": "600 g"
+     },
+     "item": "Spinach 🍃",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "spinach"
+    },
+    {
+     "name": "Eggs",
+     "qty": {
+      "2": "2",
+      "4": "4",
+      "6": "6",
+      "8": "8"
+     },
+     "item": "Eggs 🥚",
+     "key": "eggs"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "2": "½",
+      "4": "1",
+      "6": "1½",
+      "8": "2"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "2": "2 cloves",
+      "4": "3 cloves",
+      "6": "4 cloves",
+      "8": "6 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Crushed tomato",
+     "qty": {
+      "2": "75 ml",
+      "4": "150 ml",
+      "6": "225 ml",
+      "8": "300 ml"
+     },
+     "item": "Tomato sauce 🥫",
+     "key": "tomato"
+    },
+    {
+     "name": "Paprika, sweet or Vera",
+     "qty": {
+      "2": "1 tsp",
+      "4": "2 tsp",
+      "6": "3 tsp",
+      "8": "4 tsp"
+     },
+     "item": "Smoked paprika 🌶️",
+     "key": "paprika"
+    },
+    {
+     "name": "Cumin",
+     "qty": {
+      "2": "¼ tsp",
+      "4": "½ tsp",
+      "6": "¾ tsp",
+      "8": "1 tsp"
+     },
+     "item": "Cumin 🧂",
+     "key": "cumin"
+    },
+    {
+     "name": "Bay leaf",
+     "qty": {
+      "2": "1",
+      "4": "1",
+      "6": "2",
+      "8": "2"
+     },
+     "item": "Bay leaves 🍂",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "bay"
+    },
+    {
+     "name": "Vegetable broth",
+     "qty": {
+      "2": "400 ml",
+      "4": "800 ml",
+      "6": "1200 ml",
+      "8": "1600 ml"
+     },
+     "item": "Vegetable broth 🍲",
+     "new": true,
+     "section": "Rice, pasta & pantry",
+     "key": "broth"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "2 tbsp",
+      "4": "3 tbsp",
+      "6": "4 tbsp",
+      "8": "5 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    }
+   ],
+   "steps": [
+    "Check that the cod packet says desalted (\"desalado\"). Put the eggs to boil for 10 minutes, then cool them in cold water.",
+    "Meanwhile, cook the {onion} in the {oil} for 8 minutes. Add the {garlic} for 1 minute.",
+    "Take the pot off the heat, stir in the {paprika} and {cumin}, then add the {tomato} and cook 3 minutes.",
+    "Add the {broth}, {bay|bay leaf} and {chickpeas}. Simmer 12 minutes. Mash a few chickpeas against the side to thicken it.",
+    "Add the {spinach} and the {cod}. Cook 5 minutes, until the spinach wilts and the cod flakes.",
+    "Taste before adding salt. Serve with the chopped {eggs|egg}."
+   ],
+   "keep": "Fridge 1 day, because of the fish. Freezer 3 months. Do not freeze the egg: it turns rubbery, so boil it fresh.",
+   "notes": [
+    "6 or 8 portions need a large pot: brown in batches and allow 10 to 15 extra minutes."
+   ],
+   "diet": "fish",
+   "portions": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "defaultPortions": "4",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Desalted cod flakes",
+      null
+     ],
+     [
+      "Vegetable broth",
+      "a little less broth"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Cooked chickpeas, jar",
+      "qty": {
+       "2": "1 jar, about 400 g drained",
+       "4": "2 jars, about 400 g drained each",
+       "6": "3 jars, about 400 g drained each",
+       "8": "4 jars, about 400 g drained each"
+      },
+      "item": "Chickpeas 🫘",
+      "new": true,
+      "section": "Cans & eggs",
+      "key": "chickpeas"
+     },
+     {
+      "name": "Fresh spinach",
+      "qty": {
+       "2": "150 g",
+       "4": "300 g",
+       "6": "450 g",
+       "8": "600 g"
+      },
+      "item": "Spinach 🍃",
+      "new": true,
+      "section": "Fruit & veg",
+      "key": "spinach"
+     },
+     {
+      "name": "Eggs",
+      "qty": {
+       "2": "2",
+       "4": "4",
+       "6": "6",
+       "8": "8"
+      },
+      "item": "Eggs 🥚",
+      "key": "eggs"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "2": "½",
+       "4": "1",
+       "6": "1½",
+       "8": "2"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "2": "2 cloves",
+       "4": "3 cloves",
+       "6": "4 cloves",
+       "8": "6 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Crushed tomato",
+      "qty": {
+       "2": "75 ml",
+       "4": "150 ml",
+       "6": "225 ml",
+       "8": "300 ml"
+      },
+      "item": "Tomato sauce 🥫",
+      "key": "tomato"
+     },
+     {
+      "name": "Paprika, sweet or Vera",
+      "qty": {
+       "2": "1 tsp",
+       "4": "2 tsp",
+       "6": "3 tsp",
+       "8": "4 tsp"
+      },
+      "item": "Smoked paprika 🌶️",
+      "key": "paprika"
+     },
+     {
+      "name": "Cumin",
+      "qty": {
+       "2": "¼ tsp",
+       "4": "½ tsp",
+       "6": "¾ tsp",
+       "8": "1 tsp"
+      },
+      "item": "Cumin 🧂",
+      "key": "cumin"
+     },
+     {
+      "name": "Bay leaf",
+      "qty": {
+       "2": "1",
+       "4": "1",
+       "6": "2",
+       "8": "2"
+      },
+      "item": "Bay leaves 🍂",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "bay"
+     },
+     {
+      "name": "Vegetable broth",
+      "qty": {
+       "2": "300 ml",
+       "4": "600 ml",
+       "6": "900 ml",
+       "8": "1200 ml"
+      },
+      "item": "Vegetable broth 🍲",
+      "new": true,
+      "section": "Rice, pasta & pantry",
+      "key": "broth"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "2 tbsp",
+       "4": "3 tbsp",
+       "6": "4 tbsp",
+       "8": "5 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     }
+    ],
+    "steps": [
+     "Put the eggs to boil for 10 minutes, then cool them in cold water.",
+     "Meanwhile, cook the {onion} in the {oil} for 8 minutes. Add the {garlic} for 1 minute.",
+     "Take the pot off the heat, stir in the {paprika} and {cumin}, then add the {tomato} and cook 3 minutes.",
+     "Add the {broth}, {bay|bay leaf} and {chickpeas}. Simmer 12 minutes. Mash a few chickpeas against the side to thicken it.",
+     "Add the {spinach} and cook 3 minutes, until it wilts.",
+     "Season with salt: this version needs it. Serve with the chopped {eggs|egg}."
+    ],
+    "keep": "Fridge 3 days, freezer 3 months. Do not freeze the egg: boil it fresh.",
+    "notes": [],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "onion"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "garlic"
+      ],
+      "cut": "chop"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "chickpeas"
+      ],
+      "cut": "rinse and drain"
+     },
+     {
+      "whileStep": 4,
+      "ingredients": [
+       "eggs"
+      ],
+      "cut": "peel and chop"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "onion"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "garlic"
+     ],
+     "cut": "chop"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "chickpeas"
+     ],
+     "cut": "rinse and drain"
+    },
+    {
+     "whileStep": 4,
+     "ingredients": [
+      "eggs"
+     ],
+     "cut": "peel and chop"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "chicken-avocado-fajitas",
+   "name": "Chicken and avocado fajitas",
+   "emoji": "🌯",
+   "minutes": 25,
+   "tags": [
+    "Quick dinner",
+    "Lunchbox"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "qty": {
+      "2": "300 g",
+      "4": "600 g"
+     },
+     "item": "Chicken 🐔",
+     "key": "chicken"
+    },
+    {
+     "name": "Tortilla wraps",
+     "qty": {
+      "2": "4",
+      "4": "8"
+     },
+     "item": "Tortilla wraps 🌯",
+     "key": "wraps"
+    },
+    {
+     "name": "Bell pepper",
+     "qty": {
+      "2": "1",
+      "4": "2"
+     },
+     "item": "Bell peppers 🫑",
+     "key": "pepper"
+    },
+    {
+     "name": "Onion",
+     "qty": {
+      "2": "1",
+      "4": "2"
+     },
+     "item": "Onions 🧅",
+     "key": "onion"
+    },
+    {
+     "name": "Avocado",
+     "qty": {
+      "2": "1",
+      "4": "2"
+     },
+     "item": "Avocado 🥑",
+     "key": "avocado"
+    },
+    {
+     "name": "Cheese",
+     "qty": {
+      "2": "60 g",
+      "4": "120 g"
+     },
+     "item": "Cheese 🧀",
+     "key": "cheese"
+    },
+    {
+     "name": "Paprika, sweet or Vera",
+     "qty": {
+      "2": "1 tsp",
+      "4": "2 tsp"
+     },
+     "item": "Smoked paprika 🌶️",
+     "key": "paprika"
+    },
+    {
+     "name": "Cumin",
+     "qty": {
+      "2": "½ tsp",
+      "4": "1 tsp"
+     },
+     "item": "Cumin 🧂",
+     "key": "cumin"
+    },
+    {
+     "name": "Garlic",
+     "qty": {
+      "2": "1 clove",
+      "4": "2 cloves"
+     },
+     "item": "Garlic 🧄",
+     "key": "garlic"
+    },
+    {
+     "name": "Lemon",
+     "qty": {
+      "2": "½",
+      "4": "1"
+     },
+     "item": "Lemons 🍋",
+     "new": true,
+     "section": "Fruit & veg",
+     "key": "lemon"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "2 tbsp",
+      "4": "4 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    },
+    {
+     "name": "Salt",
+     "qty": {
+      "2": "to taste",
+      "4": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    }
+   ],
+   "steps": [
+    "Mix the {chicken} with the {paprika}, {cumin}, {garlic}, {salt} and half the {oil}.",
+    "Cook the {pepper} and {onion} in the rest of the {oil} over high heat for 6 minutes. Take them out.",
+    "Cook the chicken in the same pan for 5 to 6 minutes, until white all the way through (74 °C).",
+    "Warm the {wraps|tortillas} for 20 seconds per side.",
+    "Fill them with the chicken, vegetables, {avocado} with {lemon|lemon juice}, and {cheese}."
+   ],
+   "keep": "Fridge 3 days for the cooked chicken and vegetables.",
+   "notes": [
+    "For work: carry the filling cold, with the tortillas apart, and cut the avocado there so it does not go brown."
+   ],
+   "diet": "meat",
+   "portions": [
+    "2",
+    "4"
+   ],
+   "defaultPortions": "2",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Chicken breast",
+      "Cooked black or red beans, jar"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Cooked black or red beans, jar",
+      "qty": {
+       "2": "1 jar, about 400 g drained",
+       "4": "2 jars, about 400 g drained each"
+      },
+      "item": "Beans 🫘",
+      "new": true,
+      "section": "Cans & eggs",
+      "key": "beans"
+     },
+     {
+      "name": "Tortilla wraps",
+      "qty": {
+       "2": "4",
+       "4": "8"
+      },
+      "item": "Tortilla wraps 🌯",
+      "key": "wraps"
+     },
+     {
+      "name": "Bell pepper",
+      "qty": {
+       "2": "1",
+       "4": "2"
+      },
+      "item": "Bell peppers 🫑",
+      "key": "pepper"
+     },
+     {
+      "name": "Onion",
+      "qty": {
+       "2": "1",
+       "4": "2"
+      },
+      "item": "Onions 🧅",
+      "key": "onion"
+     },
+     {
+      "name": "Avocado",
+      "qty": {
+       "2": "1",
+       "4": "2"
+      },
+      "item": "Avocado 🥑",
+      "key": "avocado"
+     },
+     {
+      "name": "Cheese",
+      "qty": {
+       "2": "60 g",
+       "4": "120 g"
+      },
+      "item": "Cheese 🧀",
+      "key": "cheese"
+     },
+     {
+      "name": "Paprika, sweet or Vera",
+      "qty": {
+       "2": "1 tsp",
+       "4": "2 tsp"
+      },
+      "item": "Smoked paprika 🌶️",
+      "key": "paprika"
+     },
+     {
+      "name": "Cumin",
+      "qty": {
+       "2": "½ tsp",
+       "4": "1 tsp"
+      },
+      "item": "Cumin 🧂",
+      "key": "cumin"
+     },
+     {
+      "name": "Garlic",
+      "qty": {
+       "2": "1 clove",
+       "4": "2 cloves"
+      },
+      "item": "Garlic 🧄",
+      "key": "garlic"
+     },
+     {
+      "name": "Lemon",
+      "qty": {
+       "2": "½",
+       "4": "1"
+      },
+      "item": "Lemons 🍋",
+      "new": true,
+      "section": "Fruit & veg",
+      "key": "lemon"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "2 tbsp",
+       "4": "4 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     },
+     {
+      "name": "Salt",
+      "qty": {
+       "2": "to taste",
+       "4": "to taste"
+      },
+      "item": null,
+      "key": "salt"
+     }
+    ],
+    "steps": [
+     "Mix the {beans} with the {paprika}, {cumin}, {garlic}, {salt} and half the {oil}.",
+     "Cook the {pepper} and {onion} in the rest of the {oil} over high heat for 6 minutes. Take them out.",
+     "Heat the beans in the same pan for 4 to 5 minutes, mashing some of them so they hold together.",
+     "Warm the {wraps|tortillas} for 20 seconds per side.",
+     "Fill them with the beans, vegetables, {avocado} with {lemon|lemon juice}, and {cheese}."
+    ],
+    "keep": "Fridge 3 days for the cooked beans and vegetables.",
+    "notes": [
+     "For work: carry the filling cold, with the tortillas apart, and cut the avocado there so it does not go brown."
+    ],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "pepper",
+       "onion"
+      ],
+      "cut": "cut into strips"
+     },
+     {
+      "whileStep": null,
+      "ingredients": [
+       "garlic"
+      ],
+      "cut": "grate"
+     },
+     {
+      "whileStep": null,
+      "ingredients": [
+       "beans"
+      ],
+      "cut": "rinse and drain"
+     },
+     {
+      "whileStep": 3,
+      "ingredients": [
+       "avocado"
+      ],
+      "cut": "slice, and add the lemon juice"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "pepper",
+      "onion"
+     ],
+     "cut": "cut into strips"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "garlic"
+     ],
+     "cut": "grate"
+    },
+    {
+     "whileStep": null,
+     "ingredients": [
+      "chicken"
+     ],
+     "cut": "cut into strips; do it last"
+    },
+    {
+     "whileStep": 3,
+     "ingredients": [
+      "avocado"
+     ],
+     "cut": "slice, and add the lemon juice"
+    }
+   ],
+   "nightBefore": null
+  },
+  {
+   "id": "grilled-pork-loin",
+   "name": "Grilled pork loin with baked potatoes",
+   "emoji": "🐖",
+   "minutes": 45,
+   "tags": [
+    "Quick dinner",
+    "Lunchbox"
+   ],
+   "status": "draft",
+   "ingredients": [
+    {
+     "name": "Pork loin slices, plain or marinated",
+     "qty": {
+      "2": "300 g",
+      "4": "600 g"
+     },
+     "item": "Pork loin 🐖",
+     "new": true,
+     "section": "Meat",
+     "key": "pork"
+    },
+    {
+     "name": "Potatoes",
+     "qty": {
+      "2": "500 g",
+      "4": "1000 g"
+     },
+     "item": "Potatoes 🥔",
+     "key": "potatoes"
+    },
+    {
+     "name": "Salt and pepper",
+     "qty": {
+      "2": "to taste",
+      "4": "to taste"
+     },
+     "item": null,
+     "key": "salt"
+    },
+    {
+     "name": "Salad leaves",
+     "qty": {
+      "2": "1 bag",
+      "4": "2 bags"
+     },
+     "item": "Lettuce 🥬",
+     "key": "salad"
+    },
+    {
+     "name": "Tomatoes",
+     "qty": {
+      "2": "2",
+      "4": "4"
+     },
+     "item": "Tomatoes 🍅",
+     "key": "tomatoes"
+    },
+    {
+     "name": "Canned corn",
+     "qty": {
+      "2": "1 small can",
+      "4": "2 small cans"
+     },
+     "item": "Canned corn 🌽",
+     "key": "corn"
+    },
+    {
+     "name": "Avocado",
+     "qty": {
+      "2": "1",
+      "4": "2"
+     },
+     "item": "Avocado 🥑",
+     "key": "avocado"
+    },
+    {
+     "name": "Oil",
+     "qty": {
+      "2": "3 tbsp",
+      "4": "6 tbsp"
+     },
+     "item": "Oil 🛢️",
+     "key": "oil"
+    }
+   ],
+   "steps": [
+    "Heat the oven to 200 °C. Coat the {potatoes} with two thirds of the {oil} and the {salt|salt and pepper}.",
+    "Spread them on a tray in one layer, without crowding. Bake 35 to 40 minutes, turning them once, until golden and tender.",
+    "Meanwhile, mix the {salad|salad leaves}, {tomatoes}, {corn} and {avocado}.",
+    "When the potatoes are almost ready, cook the {pork} in a hot pan with half of the remaining {oil}, 2 to 3 minutes per side for 1 cm slices, to 63 °C. Rest it 3 minutes.",
+    "Dress the salad with the last of the {oil} and serve."
+   ],
+   "keep": "Fridge 3 days for the pork and potatoes. Dress the salad on the day.",
+   "notes": [
+    "Use medium heat if the pork is marinated: the paprika burns.",
+    "The potatoes set the time. The pork alone takes 10 minutes."
+   ],
+   "diet": "meat",
+   "portions": [
+    "2",
+    "4"
+   ],
+   "defaultPortions": "2",
+   "vegetarian": {
+    "swaps": [
+     [
+      "Pork loin slices, plain or marinated",
+      "Grilling cheese (queso para asar or halloumi)"
+     ]
+    ],
+    "ingredients": [
+     {
+      "name": "Grilling cheese (queso para asar or halloumi)",
+      "qty": {
+       "2": "250 g",
+       "4": "500 g"
+      },
+      "item": "Cheese 🧀",
+      "key": "cheese"
+     },
+     {
+      "name": "Potatoes",
+      "qty": {
+       "2": "500 g",
+       "4": "1000 g"
+      },
+      "item": "Potatoes 🥔",
+      "key": "potatoes"
+     },
+     {
+      "name": "Salt and pepper",
+      "qty": {
+       "2": "to taste",
+       "4": "to taste"
+      },
+      "item": null,
+      "key": "salt"
+     },
+     {
+      "name": "Salad leaves",
+      "qty": {
+       "2": "1 bag",
+       "4": "2 bags"
+      },
+      "item": "Lettuce 🥬",
+      "key": "salad"
+     },
+     {
+      "name": "Tomatoes",
+      "qty": {
+       "2": "2",
+       "4": "4"
+      },
+      "item": "Tomatoes 🍅",
+      "key": "tomatoes"
+     },
+     {
+      "name": "Canned corn",
+      "qty": {
+       "2": "1 small can",
+       "4": "2 small cans"
+      },
+      "item": "Canned corn 🌽",
+      "key": "corn"
+     },
+     {
+      "name": "Avocado",
+      "qty": {
+       "2": "1",
+       "4": "2"
+      },
+      "item": "Avocado 🥑",
+      "key": "avocado"
+     },
+     {
+      "name": "Oil",
+      "qty": {
+       "2": "3 tbsp",
+       "4": "6 tbsp"
+      },
+      "item": "Oil 🛢️",
+      "key": "oil"
+     }
+    ],
+    "steps": [
+     "Heat the oven to 200 °C. Coat the {potatoes} with two thirds of the {oil} and the {salt|salt and pepper}.",
+     "Spread them on a tray in one layer, without crowding. Bake 35 to 40 minutes, turning them once, until golden and tender.",
+     "Meanwhile, mix the {salad|salad leaves}, {tomatoes}, {corn} and {avocado}.",
+     "When the potatoes are almost ready, cook the {cheese} in a hot pan with half of the remaining {oil}, 1 to 2 minutes per side, until golden. Serve it right away.",
+     "Dress the salad with the last of the {oil} and serve."
+    ],
+    "keep": "Fridge 3 days for the potatoes. Cook the cheese and dress the salad on the day.",
+    "notes": [
+     "It is a salty cheese: go easy on the salt."
+    ],
+    "prep": [
+     {
+      "whileStep": null,
+      "ingredients": [
+       "potatoes"
+      ],
+      "cut": "cut into wedges"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "tomatoes",
+       "avocado"
+      ],
+      "cut": "cut in the last 10 minutes of baking"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "corn"
+      ],
+      "cut": "drain"
+     },
+     {
+      "whileStep": 2,
+      "ingredients": [
+       "cheese"
+      ],
+      "cut": "1 cm slices"
+     }
+    ],
+    "nightBefore": null
+   },
+   "prep": [
+    {
+     "whileStep": null,
+     "ingredients": [
+      "potatoes"
+     ],
+     "cut": "cut into wedges"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "tomatoes",
+      "avocado"
+     ],
+     "cut": "cut in the last 10 minutes of baking"
+    },
+    {
+     "whileStep": 2,
+     "ingredients": [
+      "corn"
+     ],
+     "cut": "drain"
+    }
+   ],
+   "nightBefore": null
+  }
+ ],
+ "dietNote": "Strict vegetarians: check that the cheese is made without animal rennet, and check labels on broth and sauces."
+}

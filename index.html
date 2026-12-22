@@ -250,7 +250,7 @@ const acts={
   tabAll:()=>go('all'),tabShop:()=>go('shop'),edit:()=>{edit=!edit;draw()},
   menu:()=>menu(),load:()=>$('file').click(),scan:()=>scan(),clear:()=>clear('List cleared'),
   tabRec:()=>{if(view==='recipe')$('back').click();else go('recipes')},back:()=>{if(history.state?.recipe)history.back();else toRecipes()},
-  rnew:()=>editor(),redit:()=>editor(R(),current().veg),rmenu:()=>recipeMenu(),tolist:()=>toList(),share:()=>sharePanel(),
+  rnew:()=>editor(),redit:()=>editor(R(),current().veg),rmenu:()=>recipeMenu(),tolist:()=>toList(),getrec:()=>getRecipes(),share:()=>sharePanel(),
   vege:()=>change(()=>{const c=cook(rid);c.veg=!c.veg}),tried:()=>change(()=>{R().status='tried'},'Draft label removed'),
   cooked:()=>{change(()=>{cook(rid).t={}},'Ticks cleared');document.querySelector('main').scrollTop=0},
   addq:()=>itemSheet(null,q.trim()),newitem:()=>itemSheet(),newcat:()=>catSheet(),
@@ -274,8 +274,9 @@ function menu(){
 <button type="button" class="plain" id="mqr">Show QR for my phone<small>Send this list to another device</small></button>
 <button type="button" class="plain" id="mscan">Scan QR from PC</button>
 <button type="button" class="plain" id="msave">Save backup file<small>${last?'Last saved '+esc(new Date(+last).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})):'Never saved on this device'}</small></button>
-<button type="button" class="plain" id="mload">Load items, recipes or backup file</button></div>${CLOSE}`);
-  if(PREVIEW)for(const k of['mqr','mscan','msave'])$(k).disabled=true;
+<button type="button" class="plain" id="mload">Load items, recipes or backup file</button><button type="button" class="plain" id="mrec">Get my recipes<small>Downloads the ones saved with the app</small></button></div>${CLOSE}`);
+  if(PREVIEW)for(const k of['mqr','mscan','msave','mrec'])$(k).disabled=true;
+  $('mrec').onclick=getRecipes;
   if(install)$('minst').onclick=()=>{$('dlg').close();install.prompt();install=null};
   $('mqr').onclick=()=>showQR(Object.keys(S.need).length?'l':'s');$('mscan').onclick=scan;
   $('msave').onclick=backup;$('mload').onclick=()=>{$('dlg').close();$('file').click()};
@@ -417,8 +418,8 @@ function drawList(){
   $('list').innerHTML=S.recipes.length?`<div class="pills">${chip('veg','Vegetarian')}${chip('fish','Fish + vegetarian')}${tags.map(t=>chip(t,t)).join('')}</div>`+(show.map(r=>{
     const asVeg=diet&&!allowed(r,diet),[d,h]=DIET[asVeg?'vegetarian':r.diet],busy=Object.keys(S.cook[r.id]?.t??{}).length;
     return `<button class="rrow" id="r-${esc(r.id)}" data-recipe="${esc(r.id)}" style="--h:${h}"><i>${esc(r.emoji)}</i><div><b>${esc(r.name)}</b><span class="diet">${asVeg?'Vegetarian version':d+(r.vegetarian?' or vegetarian':'')}</span><span> · ${r.minutes?r.minutes+' min':''}${r.tags.length?' · '+esc(r.tags.join(', ')):''}${busy?' · cooking now':''}</span></div></button>`}).join('')||'<div class="empty"><b>No recipe matches</b>Change the filters or the search.</div>')
-    :'<div class="empty"><b>No recipes yet</b>Load your recipes file, or tap New to write one.</div>';
-  $('end').innerHTML=S.recipes.length?'':'<button class="solid" id="load">Load recipes file</button>';
+    :'<div class="empty"><b>No recipes yet</b>Get the ones saved with the app, or tap New to write one.</div>';
+  $('end').innerHTML=S.recipes.length?'':(PREVIEW?'':'<button class="solid" id="getrec">Get my recipes</button>')+'<button class="plain" id="load">Load from a file</button>';
 }
 
 function drawRecipe(){
@@ -657,6 +658,15 @@ function addRecipes(list){
   if(!old&&list.length>1)return put();
   panel(list.length===1?list[0].name:'Update recipes?',`<p>${old?count(old,'recipe')+' you already have will be replaced, including changes you made to '+(old===1?'it':'them')+'. Your own notes stay.':'Add this recipe to your app?'}</p><div class="row"><button class="plain">Cancel</button><button type="button" class="solid" id="yes">${old?'Replace':'Add'}</button></div>`);
   $('yes').onclick=put;
+}
+// recipes.json sits next to the app on the web. The kept copy is dropped first, so this always gets the latest one.
+async function getRecipes(){
+  if($('dlg').open)$('dlg').close();
+  let res;
+  try{await(await caches.open('ger-shopping-list')).delete('recipes.json').catch(()=>{});res=await fetch('recipes.json',{cache:'no-cache'})}
+  catch{return panel('No connection',`<p>Getting the recipes needs internet this one time. After that they work without signal.</p>${CLOSE}`)}
+  try{if(!res.ok)throw 0;const list=(await res.json()).recipes.map(cleanRecipe);if(!list.length)throw 0;addRecipes(list)}
+  catch{panel('Recipes not found',`<p>${res.status===404?'recipes.json is not in the repository yet. If you just uploaded it, wait up to 10 minutes and try again.':'recipes.json could not be read. Upload it again.'}</p>${CLOSE}`)}
 }
 function recipeMenu(){
   const {r,v,p,veg}=current();
